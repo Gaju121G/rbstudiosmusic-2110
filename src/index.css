@@ -1,4 +1,7 @@
-@import "tailwindcss";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
 
 /* Theme from tailwind.config.ts: colors, radii and fonts. Values read the :root/.dark variables below. */
 @theme inline {
