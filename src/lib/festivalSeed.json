@@ -1,0 +1,171 @@
+[
+  { "m": 11, "d": 8, "k": "diwali", "n": "Diwali", "e": "🪔", "c": ["#7c1d6f", "#c026d3", "#f59e0b"] }
+,  { "m": 3, "d": 4, "k": "holi", "n": "Holi", "e": "🎨", "c": ["#db2777", "#16a34a", "#eab308"] }
+,  { "m": 10, "d": 11, "k": "navratri", "n": "Navratri", "e": "🔱", "c": ["#dc2626", "#ea580c", "#a21caf"] }
+,  { "m": 3, "d": 20, "k": "eid", "n": "Eid Mubarak", "e": "🌙", "c": ["#047857", "#0d9488", "#d4af37"] }
+,  { "m": 12, "d": 25, "k": "christmas", "n": "Christmas", "e": "🎄", "c": ["#b91c1c", "#15803d", "#e5e7eb"] }
+,  { "m": 1, "d": 1, "k": "newyear", "n": "New Year", "e": "🎊", "c": ["#1d4ed8", "#7c3aed", "#eab308"] }
+,  { "m": 9, "d": 14, "k": "ganesh", "n": "Ganesh Chaturthi", "e": "🕉️", "c": ["#ea580c", "#dc2626", "#eab308"] }
+,  { "m": 8, "d": 28, "k": "rakhi", "n": "Raksha Bandhan", "e": "🪢", "c": ["#b45309", "#e11d48", "#f472b6"] }
+,  { "m": 8, "d": 15, "k": "independence", "n": "Independence Day", "e": "🇮🇳", "c": ["#ea580c", "#f8fafc", "#16a34a"] }
+,  { "m": 9, "d": 3, "k": "onam", "n": "Onam", "e": "🌼", "c": ["#ca8a04", "#65a30d", "#f59e0b"] }
+,  { "m": 1, "d": 14, "k": "pongal", "n": "Pongal", "e": "🌾", "c": ["#b45309", "#ca8a04", "#4d7c0f"] }
+,  { "m": 4, "d": 14, "k": "baisakhi", "n": "Baisakhi", "e": "🌾", "c": ["#15803d", "#ca8a04", "#ea580c"] }
+,  { "m": 2, "d": 15, "k": "shivratri", "n": "Maha Shivratri", "e": "🔱", "c": ["#1e3a8a", "#4338ca", "#94a3b8"] }
+,  { "m": 11, "d": 24, "k": "gurpurab", "n": "Gurpurab", "e": "🪯", "c": ["#f97316", "#f59e0b", "#38bdf8"] }
+,  { "m": 9, "d": 4, "k": "janmashtami", "n": "Krishna Janmashtami", "e": "🦚", "c": ["#1d4ed8", "#7c3aed", "#facc15"] }
+,  { "m": 1, "d": 15, "k": "sankranti", "n": "Makar Sankranti", "e": "🪁", "c": ["#0284c7", "#f59e0b", "#dc2626"] }
+,  { "m": 1, "d": 13, "k": "lohri", "n": "Lohri", "e": "🔥", "c": ["#7c2d12", "#ea580c", "#eab308"] }
+,  { "m": 3, "d": 19, "k": "gudipadwa", "n": "Gudi Padwa", "e": "🎏", "c": ["#b91c1c", "#f59e0b", "#facc15"] }
+,  { "m": 3, "d": 19, "k": "ugadi", "n": "Ugadi", "e": "🌸", "c": ["#15803d", "#eab308", "#f472b6"] }
+,  { "m": 4, "d": 14, "k": "vishu", "n": "Vishu", "e": "🌺", "c": ["#facc15", "#16a34a", "#eab308"] }
+,  { "m": 11, "d": 15, "k": "chhath", "n": "Chhath Puja", "e": "🌞", "c": ["#c2410c", "#f59e0b", "#78350f"] }
+,  { "m": 3, "d": 26, "k": "ramnavami", "n": "Ram Navami", "e": "🏹", "c": ["#dc2626", "#f59e0b", "#fde047"] }
+,  { "m": 4, "d": 2, "k": "hanuman", "n": "Hanuman Jayanti", "e": "🚩", "c": ["#b91c1c", "#f97316", "#fbbf24"] }
+,  { "m": 4, "d": 2, "k": "mahavir", "n": "Mahavir Jayanti", "e": "🙏", "c": ["#065f46", "#0d9488", "#facc15"] }
+,  { "m": 5, "d": 1, "k": "buddha", "n": "Buddha Purnima", "e": "🌕", "c": ["#4338ca", "#6366f1", "#e5e7eb"] }
+,  { "m": 8, "d": 6, "k": "teej", "n": "Hariyali Teej", "e": "🦋", "c": ["#15803d", "#22c55e", "#f472b6"] }
+,  { "m": 11, "d": 1, "k": "karvachauth", "n": "Karva Chauth", "e": "🌙", "c": ["#be123c", "#a21caf", "#f59e0b"] }
+,  { "m": 11, "d": 6, "k": "dhanteras", "n": "Dhanteras", "e": "💰", "c": ["#78350f", "#d97706", "#fbbf24"] }
+,  { "m": 11, "d": 10, "k": "bhaidooj", "n": "Bhai Dooj", "e": "🪔", "c": ["#9d174d", "#db2777", "#f59e0b"] }
+,  { "m": 1, "d": 26, "k": "republic", "n": "Republic Day", "e": "🇮🇳", "c": ["#1e40af", "#f8fafc", "#16a34a"] }
+,  { "m": 10, "d": 2, "k": "gandhi", "n": "Gandhi Jayanti", "e": "🕊️", "c": ["#166534", "#f8fafc", "#f59e0b"] }
+,  { "m": 10, "d": 11, "k": "durgapuja", "n": "Durga Puja", "e": "🌺", "c": ["#b91c1c", "#dc2626", "#facc15"] }
+,  { "m": 1, "d": 23, "k": "basantpanchami", "n": "Basant Panchami", "e": "🎼", "c": ["#ca8a04", "#eab308", "#facc15"] }
+,  { "m": 6, "d": 21, "k": "worldmusicday", "n": "World Music Day", "e": "🎵", "c": ["#7c3aed", "#db2777", "#06b6d4"] }
+,  { "m": 7, "d": 15, "k": "rathyatra", "n": "Rath Yatra", "e": "🛕", "c": ["#c2410c", "#b91c1c", "#facc15"] }
+,  { "m": 2, "d": 14, "k": "valentine", "n": "Valentine's Day", "e": "💝", "c": ["#be123c", "#db2777", "#f472b6"] }
+,  { "m": 4, "d": 5, "k": "easter", "n": "Easter", "e": "🐣", "c": ["#0d9488", "#22c55e", "#fde047"] }
+,  { "m": 10, "d": 31, "k": "halloween", "n": "Halloween", "e": "🎃", "c": ["#7c2d12", "#ea580c", "#4ade80"] }
+,  { "m": 11, "d": 14, "k": "childrensday", "n": "Children's Day", "e": "🧸", "c": ["#0284c7", "#f59e0b", "#f472b6"] }
+,  { "m": 4, "d": 14, "k": "ambedkar", "n": "Ambedkar Jayanti", "e": "📘", "c": ["#1d4ed8", "#0891b2", "#f8fafc"] }
+,  { "m": 8, "d": 17, "k": "nowruz", "n": "Parsi New Year", "e": "🌸", "c": ["#0f766e", "#d97706", "#fbbf24"] }
+,  { "m": 10, "d": 20, "k": "dussehra", "n": "Dussehra", "e": "🏹", "c": ["#b91c1c", "#ea580c", "#facc15"] }
+,  { "m": 8, "d": 12, "k": "nagpanchami", "n": "Nag Panchami", "e": "🐍", "c": ["#166534", "#4d7c0f", "#facc15"] }
+,  { "m": 10, "d": 10, "k": "mahalaya", "n": "Mahalaya", "e": "🪷", "c": ["#7f1d1d", "#9f1239", "#e7e5e4"] }
+,  { "m": 5, "d": 24, "k": "gangadussehra", "n": "Ganga Dussehra", "e": "🌊", "c": ["#0369a1", "#0891b2", "#38bdf8"] }
+,  { "m": 2, "d": 17, "k": "lunarnewyear", "n": "Lunar New Year", "e": "🐉", "c": ["#dc2626", "#ea580c", "#facc15"] }
+,  { "m": 4, "d": 13, "k": "songkran", "n": "Songkran", "e": "💦", "c": ["#0891b2", "#22d3ee", "#fde047"] }
+,  { "m": 11, "d": 26, "k": "thanksgiving", "n": "Thanksgiving", "e": "🦃", "c": ["#78350f", "#b45309", "#ca8a04"] }
+,  { "m": 3, "d": 17, "k": "stpatricks", "n": "St. Patrick's Day", "e": "☘️", "c": ["#14532d", "#16a34a", "#facc15"] }
+,  { "m": 5, "d": 10, "k": "mothersday", "n": "Mother's Day", "e": "💐", "c": ["#be185d", "#ec4899", "#f9a8d4"] }
+,  { "m": 6, "d": 21, "k": "fathersday", "n": "Father's Day", "e": "👔", "c": ["#1e3a8a", "#3b82f6", "#f59e0b"] }
+,  { "m": 3, "d": 8, "k": "womensday", "n": "Women's Day", "e": "💜", "c": ["#6d28d9", "#a21caf", "#f472b6"] }
+,  { "m": 6, "d": 21, "k": "yogaday", "n": "Yoga Day", "e": "🧘", "c": ["#15803d", "#0d9488", "#facc15"] }
+,  { "m": 9, "d": 5, "k": "teachersday", "n": "Teachers' Day", "e": "📚", "c": ["#7c2d12", "#c2410c", "#fbbf24"] }
+,  { "m": 4, "d": 22, "k": "earthday", "n": "Earth Day", "e": "🌍", "c": ["#166534", "#0d9488", "#38bdf8"] }
+,  { "m": 4, "d": 14, "k": "bihu", "n": "Bohag Bihu", "e": "🎭", "c": ["#b91c1c", "#f59e0b", "#16a34a"] }
+,  { "m": 4, "d": 14, "k": "puthandu", "n": "Tamil New Year", "e": "🥭", "c": ["#b91c1c", "#ea580c", "#fbbf24"] }
+,  { "m": 11, "d": 9, "k": "gujaratinewyear", "n": "Bestu Varas", "e": "🪔", "c": ["#86198f", "#db2777", "#fbbf24"] }
+,  { "m": 10, "d": 24, "k": "valmiki", "n": "Valmiki Jayanti", "e": "📜", "c": ["#4c1d95", "#b45309", "#fbbf24"] }
+,  { "m": 11, "d": 9, "k": "govardhan", "n": "Govardhan Puja", "e": "🐄", "c": ["#166534", "#65a30d", "#f59e0b"] }
+,  { "m": 11, "d": 23, "k": "devdeepawali", "n": "Dev Deepawali", "e": "🪔", "c": ["#5b21b6", "#8b5cf6", "#fde047"] }
+,  { "m": 4, "d": 19, "k": "akshayatritiya", "n": "Akshaya Tritiya", "e": "🪙", "c": ["#a16207", "#eab308", "#fef08a"] }
+,  { "m": 7, "d": 29, "k": "gurupurnima", "n": "Guru Purnima", "e": "📖", "c": ["#0f766e", "#14b8a6", "#fbbf24"] }
+,  { "m": 2, "d": 18, "k": "ramadan", "n": "Ramadan Kareem", "e": "🌙", "c": ["#365314", "#65a30d", "#facc15"] }
+,  { "m": 10, "d": 27, "k": "ahoiashtami", "n": "Ahoi Ashtami", "e": "🌟", "c": ["#0369a1", "#38bdf8", "#f472b6"] }
+,  { "m": 1, "d": 12, "k": "youthday", "n": "National Youth Day", "e": "🚀", "c": ["#c2410c", "#f97316", "#fbbf24"] }
+,  { "m": 2, "d": 13, "k": "radioday", "n": "World Radio Day", "e": "📻", "c": ["#7f1d1d", "#dc2626", "#fdba74"] }
+,  { "m": 2, "d": 19, "k": "shivajijayanti", "n": "Shivaji Jayanti", "e": "🏰", "c": ["#b91c1c", "#f59e0b", "#fbbf24"] }
+,  { "m": 2, "d": 28, "k": "scienceday", "n": "National Science Day", "e": "🔬", "c": ["#1e40af", "#0ea5e9", "#a5f3fc"] }
+,  { "m": 3, "d": 3, "k": "wildlifeday", "n": "World Wildlife Day", "e": "🐅", "c": ["#14532d", "#84cc16", "#dc2626"] }
+,  { "m": 3, "d": 21, "k": "poetryday", "n": "World Poetry Day", "e": "🖋️", "c": ["#581c87", "#7e22ce", "#fb7185"] }
+,  { "m": 3, "d": 22, "k": "waterday", "n": "World Water Day", "e": "💧", "c": ["#0c4a6e", "#0284c7", "#67e8f9"] }
+,  { "m": 3, "d": 27, "k": "theatreday", "n": "World Theatre Day", "e": "🎭", "c": ["#831843", "#db2777", "#22d3ee"] }
+,  { "m": 4, "d": 5, "k": "maritimeday", "n": "National Maritime Day", "e": "⚓", "c": ["#0c4a6e", "#0369a1", "#f59e0b"] }
+,  { "m": 4, "d": 7, "k": "healthday", "n": "World Health Day", "e": "💚", "c": ["#15803d", "#4ade80", "#84cc16"] }
+,  { "m": 4, "d": 18, "k": "heritageday", "n": "World Heritage Day", "e": "🏛️", "c": ["#7c2d12", "#b45309", "#e7e5e4"] }
+,  { "m": 4, "d": 29, "k": "danceday", "n": "International Dance Day", "e": "💃", "c": ["#9d174d", "#ec4899", "#fde047"] }
+,  { "m": 4, "d": 30, "k": "phalkejayanti", "n": "Dadasaheb Phalke Jayanti", "e": "🎬", "c": ["#450a0a", "#7f1d1d", "#fbbf24"] }
+,  { "m": 5, "d": 1, "k": "maharashtraday", "n": "Maharashtra Day", "e": "🏵️", "c": ["#b91c1c", "#f59e0b", "#22c55e"] }
+,  { "m": 5, "d": 11, "k": "techday", "n": "National Technology Day", "e": "💡", "c": ["#312e81", "#6366f1", "#f0abfc"] }
+,  { "m": 6, "d": 5, "k": "envday", "n": "World Environment Day", "e": "🌱", "c": ["#065f46", "#10b981", "#fde047"] }
+,  { "m": 6, "d": 8, "k": "oceansday", "n": "World Oceans Day", "e": "🐬", "c": ["#0e7490", "#06b6d4", "#f0f9ff"] }
+,  { "m": 6, "d": 9, "k": "vatapurnima", "n": "Vat Purnima", "e": "🌳", "c": ["#166534", "#0d9488", "#f59e0b"] }
+,  { "m": 7, "d": 1, "k": "doctorsday", "n": "National Doctors' Day", "e": "🩺", "c": ["#be123c", "#f43f5e", "#fbbf24"] }
+,  { "m": 7, "d": 17, "k": "emojiday", "n": "World Emoji Day", "e": "😄", "c": ["#f59e0b", "#fbbf24", "#a855f7"] }
+,  { "m": 8, "d": 2, "k": "friendshipday", "n": "Friendship Day", "e": "🤝", "c": ["#0369a1", "#14b8a6", "#fb7185"] }
+,  { "m": 8, "d": 19, "k": "photoday", "n": "World Photography Day", "e": "📸", "c": ["#0f172a", "#475569", "#38bdf8"] }
+,  { "m": 8, "d": 29, "k": "sportsday", "n": "National Sports Day", "e": "🏅", "c": ["#c2410c", "#f59e0b", "#16a34a"] }
+,  { "m": 9, "d": 8, "k": "literacyday", "n": "International Literacy Day", "e": "📖", "c": ["#4c1d95", "#7c3aed", "#f472b6"] }
+,  { "m": 9, "d": 15, "k": "engineersday", "n": "Engineers' Day", "e": "⚙️", "c": ["#374151", "#6b7280", "#fbbf24"] }
+,  { "m": 9, "d": 21, "k": "peaceday", "n": "World Peace Day", "e": "🕊️", "c": ["#1d4ed8", "#60a5fa", "#e0f2fe"] }
+,  { "m": 9, "d": 24, "k": "anantchaturdashi", "n": "Anant Chaturdashi", "e": "🔔", "c": ["#1e1b4b", "#4338ca", "#fbbf24"] }
+,  { "m": 9, "d": 27, "k": "tourismday", "n": "World Tourism Day", "e": "🧳", "c": ["#0d9488", "#f59e0b", "#fde68a"] }
+,  { "m": 10, "d": 8, "k": "airforceday", "n": "Indian Air Force Day", "e": "✈️", "c": ["#1e3a8a", "#3b82f6", "#e5e7eb"] }
+,  { "m": 10, "d": 16, "k": "foodday", "n": "World Food Day", "e": "🍲", "c": ["#9a3412", "#ea580c", "#facc15"] }
+,  { "m": 10, "d": 24, "k": "unday", "n": "United Nations Day", "e": "🌐", "c": ["#1d4ed8", "#3b82f6", "#86efac"] }
+,  { "m": 11, "d": 11, "k": "educationday", "n": "National Education Day", "e": "🎓", "c": ["#312e81", "#818cf8", "#fde047"] }
+,  { "m": 11, "d": 21, "k": "tvday", "n": "World Television Day", "e": "📺", "c": ["#111827", "#4b5563", "#22d3ee"] }
+,  { "m": 12, "d": 1, "k": "aidsday", "n": "World AIDS Day", "e": "🎗️", "c": ["#9f1239", "#e11d48", "#86198f"] }
+,  { "m": 12, "d": 10, "k": "humanrightsday", "n": "Human Rights Day", "e": "⚖️", "c": ["#0f766e", "#f8fafc", "#f59e0b"] }
+,  { "m": 12, "d": 14, "k": "energyday", "n": "Energy Conservation Day", "e": "🔋", "c": ["#78350f", "#ca8a04", "#65a30d"] }
+,  { "m": 9, "d": 25, "k": "worldpharmacistday", "n": "World Pharmacist Day", "e": "💊", "c": ["#0e7490", "#0d9488", "#4ade80"] }
+,  { "m": 9, "d": 14, "k": "hindidiwas", "n": "Hindi Diwas", "e": "📜", "c": ["#7f1d1d", "#b91c1c", "#f59e0b"] }
+,  { "m": 9, "d": 29, "k": "worldheartday", "n": "World Heart Day", "e": "❤️", "c": ["#9f1239", "#e11d48", "#fb7185"] }
+,  { "m": 10, "d": 1, "k": "coffeeday", "n": "International Coffee Day", "e": "☕", "c": ["#78350f", "#92400e", "#d4a373"] }
+,  { "m": 10, "d": 4, "k": "animalday", "n": "World Animal Day", "e": "🐾", "c": ["#166534", "#65a30d", "#facc15"] }
+,  { "m": 10, "d": 9, "k": "sightday", "n": "World Sight Day", "e": "👁️", "c": ["#1e3a8a", "#2563eb", "#38bdf8"] }
+,  { "m": 10, "d": 11, "k": "girlchildday", "n": "International Girl Child Day", "e": "👧", "c": ["#9d174d", "#db2777", "#f9a8d4"] }
+,  { "m": 12, "d": 5, "k": "soilday", "n": "World Soil Day", "e": "🌱", "c": ["#3f6212", "#4d7c0f", "#a3e635"] }
+,  { "m": 5, "d": 4, "k": "laughterday", "n": "World Laughter Day", "e": "😂", "c": ["#c2410c", "#f97316", "#fde047"] }
+,  { "m": 8, "d": 23, "k": "spaceday", "n": "National Space Day", "e": "🚀", "c": ["#1e1b4b", "#4338ca", "#818cf8"] }
+,  { "m": 8, "d": 27, "k": "hartalika", "n": "Hartalika Teej", "e": "🦚", "c": ["#166534", "#0d9488", "#f472b6"] }
+,  { "m": 10, "d": 4, "k": "kojagiri", "n": "Kojagiri Purnima", "e": "🌕", "c": ["#6d28d9", "#a21caf", "#fbbf24"] }
+,  { "m": 11, "d": 12, "k": "tulsi", "n": "Tulsi Vivah", "e": "🌿", "c": ["#15803d", "#eab308", "#f97316"] }
+,  { "m": 12, "d": 9, "k": "gitajayanti", "n": "Gita Jayanti", "e": "📖", "c": ["#7c2d12", "#b45309", "#fbbf24"] }
+,  { "m": 7, "d": 26, "k": "kargil", "n": "Kargil Vijay Diwas", "e": "🎖️", "c": ["#065f46", "#0d9488", "#f8fafc"] }
+,  { "m": 1, "d": 15, "k": "armyday", "n": "Indian Army Day", "e": "🪖", "c": ["#374151", "#1e3a8a", "#f8fafc"] }
+,  { "m": 12, "d": 4, "k": "navyday", "n": "Indian Navy Day", "e": "⚓", "c": ["#0c4a6e", "#0369a1", "#f8fafc"] }
+,  { "m": 4, "d": 30, "k": "jazzday", "n": "International Jazz Day", "e": "🎷", "c": ["#312e81", "#4338ca", "#f59e0b"] }
+,  { "m": 4, "d": 15, "k": "boishakh", "n": "Pohela Boishakh", "e": "🎏", "c": ["#dc2626", "#f97316", "#facc15"] }
+,  { "m": 1, "d": 25, "k": "votersday", "n": "National Voters Day", "e": "🗳️", "c": ["#1d4ed8", "#0891b2", "#f59e0b"] }
+,  { "m": 3, "d": 30, "k": "rajasthandiwas", "n": "Rajasthan Diwas", "e": "🕌", "c": ["#c2410c", "#dc2626", "#fbbf24"] }
+,  { "m": 3, "d": 22, "k": "bihardiwas", "n": "Bihar Diwas", "e": "🌞", "c": ["#b45309", "#eab308", "#16a34a"] }
+,  { "m": 1, "d": 3, "k": "savitribai", "n": "Savitribai Phule Jayanti", "e": "📚", "c": ["#5b21b6", "#9333ea", "#fbbf24"] }
+,  { "m": 1, "d": 23, "k": "netaji", "n": "Netaji Jayanti", "e": "🎖️", "c": ["#7f1d1d", "#991b1b", "#facc15"] }
+,  { "m": 2, "d": 25, "k": "shabebarat", "n": "Shab-e-Barat", "e": "🌙", "c": ["#172554", "#1e3a8a", "#38bdf8"] }
+,  { "m": 3, "d": 13, "k": "holikadahan", "n": "Holika Dahan", "e": "🔥", "c": ["#7c2d12", "#b45309", "#f87171"] }
+,  { "m": 3, "d": 26, "k": "chaitranavratri", "n": "Chaitra Navratri", "e": "🌸", "c": ["#e11d48", "#fb7185", "#fbbf24"] }
+,  { "m": 5, "d": 2, "k": "parshuram", "n": "Parshuram Jayanti", "e": "⚔️", "c": ["#312e81", "#4f46e5", "#fb923c"] }
+,  { "m": 5, "d": 9, "k": "rabindra", "n": "Rabindra Jayanti", "e": "🎭", "c": ["#155e75", "#0891b2", "#fde047"] }
+,  { "m": 5, "d": 27, "k": "bakrid", "n": "Bakrid Eid", "e": "🐐", "c": ["#14532d", "#166534", "#d4d4d8"] }
+,  { "m": 6, "d": 2, "k": "kabir", "n": "Sant Kabir Jayanti", "e": "🪷", "c": ["#713f12", "#a16207", "#34d399"] }
+,  { "m": 6, "d": 25, "k": "muharram", "n": "Muharram", "e": "🕌", "c": ["#1c1917", "#44403c", "#a8a29e"] }
+,  { "m": 7, "d": 6, "k": "ashadhi", "n": "Ashadhi Ekadashi", "e": "🛕", "c": ["#831843", "#be185d", "#fbbf24"] }
+,  { "m": 8, "d": 26, "k": "miladunnabi", "n": "Eid-e-Milad", "e": "🌟", "c": ["#064e3b", "#059669", "#fef08a"] }
+,  { "m": 9, "d": 28, "k": "bhagatsingh", "n": "Shaheed Bhagat Singh Jayanti", "e": "🔴", "c": ["#450a0a", "#b91c1c", "#f5f5f4"] }
+,  { "m": 10, "d": 10, "k": "mahanavami", "n": "Maha Navami", "e": "🌺", "c": ["#7c1d6f", "#a21caf", "#fb7185"] }
+,  { "m": 10, "d": 31, "k": "unityday", "n": "National Unity Day", "e": "🏛️", "c": ["#1f2937", "#dc2626", "#84cc16"] }
+,  { "m": 11, "d": 1, "k": "ayurvedaday", "n": "Ayurveda Day", "e": "🌿", "c": ["#134e4a", "#0f766e", "#4ade80"] }
+,  { "m": 11, "d": 26, "k": "constitutionday", "n": "Constitution Day", "e": "📜", "c": ["#0c4a6e", "#1e40af", "#fbbf24"] }
+,  { "m": 12, "d": 7, "k": "flagday", "n": "Armed Forces Flag Day", "e": "🎗️", "c": ["#171717", "#dc2626", "#facc15"] }
+,  { "m": 12, "d": 22, "k": "mathday", "n": "National Mathematics Day", "e": "🧮", "c": ["#1e1b4b", "#3730a3", "#22d3ee"] }
+,  { "m": 12, "d": 23, "k": "kisandiwas", "n": "Kisan Diwas", "e": "🌾", "c": ["#3f6212", "#65a30d", "#fde047"] }
+,  { "m": 6, "d": 26, "k": "beatlesday", "n": "Global Beatles Day", "e": "🎸", "c": ["#431407", "#9a3412", "#f59e0b"] }
+,  { "m": 9, "d": 30, "k": "podcastday", "n": "International Podcast Day", "e": "🎙️", "c": ["#1e3a8a", "#6366f1", "#f472b6"] }
+,  { "m": 11, "d": 13, "k": "kindnessday", "n": "World Kindness Day", "e": "🤗", "c": ["#be185d", "#f472b6", "#fde68a"] }
+,  { "m": 1, "d": 4, "k": "brailleday", "n": "World Braille Day", "e": "📖", "c": ["#1d4ed8", "#3b82f6", "#facc15"] }
+,  { "m": 2, "d": 21, "k": "motherlanguageday", "n": "Mother Language Day", "e": "🗣️", "c": ["#5b21b6", "#8b5cf6", "#fbbf24"] }
+,  { "m": 3, "d": 4, "k": "safetyday", "n": "National Safety Day", "e": "🦺", "c": ["#b45309", "#f59e0b", "#f8fafc"] }
+,  { "m": 3, "d": 25, "k": "purpleday", "n": "Purple Day", "e": "💜", "c": ["#581c87", "#a855f7", "#e9d5ff"] }
+,  { "m": 5, "d": 17, "k": "hypertensionday", "n": "World Hypertension Day", "e": "🫀", "c": ["#9f1239", "#e11d48", "#fda4af"] }
+,  { "m": 5, "d": 31, "k": "notobacco", "n": "World No Tobacco Day", "e": "🚭", "c": ["#166534", "#22c55e", "#f8fafc"] }
+,  { "m": 7, "d": 11, "k": "populationday", "n": "World Population Day", "e": "👥", "c": ["#0c4a6e", "#0284c7", "#a5f3fc"] }
+,  { "m": 8, "d": 12, "k": "youthdayint", "n": "International Youth Day", "e": "🛹", "c": ["#4c1d95", "#7c3aed", "#22d3ee"] }
+,  { "m": 10, "d": 16, "k": "bossday", "n": "National Boss Day", "e": "👑", "c": ["#78350f", "#d97706", "#fde68a"] }
+,  { "m": 12, "d": 31, "k": "newyearseve", "n": "New Year's Eve", "e": "🎆", "c": ["#0f172a", "#6d28d9", "#fbbf24"] }
+,  { "m": 4, "d": 10, "k": "siblingsday", "n": "Siblings Day", "e": "👫", "c": ["#be123c", "#f97316", "#fbbf24"] }
+,  { "m": 4, "d": 3, "k": "goodfriday", "n": "Good Friday", "e": "✝️", "c": ["#450a0a", "#7f1d1d", "#525252"] }
+,  { "m": 4, "d": 1, "k": "aprilfools", "n": "April Fools' Day", "e": "🃏", "c": ["#7e22ce", "#f43f5e", "#facc15"] }
+,  { "m": 2, "d": 15, "k": "ravidas", "n": "Sant Ravidas Jayanti", "e": "🙏", "c": ["#166534", "#15803d", "#fbbf24"] }
+,  { "m": 4, "d": 23, "k": "worldbookday", "n": "World Book Day", "e": "📚", "c": ["#1e3a8a", "#2563eb", "#f59e0b"] }
+,  { "m": 5, "d": 3, "k": "pressfreedom", "n": "World Press Freedom Day", "e": "📰", "c": ["#0f766e", "#0d9488", "#f8fafc"] }
+,  { "m": 5, "d": 15, "k": "familyday", "n": "International Day of Families", "e": "👨‍👩‍👧‍👦", "c": ["#7c2d12", "#ea580c", "#fed7aa"] }
+,  { "m": 7, "d": 18, "k": "mandeladay", "n": "Nelson Mandela Day", "e": "🕊️", "c": ["#0c4a6e", "#0284c7", "#fbbf24"] }
+,  { "m": 7, "d": 29, "k": "tigerday", "n": "International Tiger Day", "e": "🐯", "c": ["#78350f", "#c2410c", "#fbbf24"] }
+,  { "m": 8, "d": 26, "k": "dogday", "n": "International Dog Day", "e": "🐕", "c": ["#7c2d12", "#b45309", "#fcd34d"] }
+,  { "m": 9, "d": 16, "k": "ozoneday", "n": "World Ozone Day", "e": "🌍", "c": ["#0c4a6e", "#0891b2", "#4ade80"] }
+,  { "m": 10, "d": 10, "k": "mentalhealthday", "n": "World Mental Health Day", "e": "🧠", "c": ["#166534", "#16a34a", "#a7f3d0"] }
+,  { "m": 12, "d": 26, "k": "boxingday", "n": "Boxing Day", "e": "🎁", "c": ["#166534", "#dc2626", "#f8fafc"] }
+]
