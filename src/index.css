@@ -2,158 +2,6 @@
 @tailwind components;
 @tailwind utilities;
 
-
-/* Theme from tailwind.config.ts: colors, radii and fonts. Values read the :root/.dark variables below. */
-@theme inline {
-  --color-border: hsl(var(--border));
-  --color-input: hsl(var(--input));
-  --color-ring: hsl(var(--ring));
-  --color-background: hsl(var(--background));
-  --color-foreground: hsl(var(--foreground));
-  --color-primary: hsl(var(--primary));
-  --color-primary-foreground: hsl(var(--primary-foreground));
-  --color-secondary: hsl(var(--secondary));
-  --color-secondary-foreground: hsl(var(--secondary-foreground));
-  --color-destructive: hsl(var(--destructive));
-  --color-destructive-foreground: hsl(var(--destructive-foreground));
-  --color-muted: hsl(var(--muted));
-  --color-muted-foreground: hsl(var(--muted-foreground));
-  --color-accent: hsl(var(--accent));
-  --color-accent-foreground: hsl(var(--accent-foreground));
-  --color-popover: hsl(var(--popover));
-  --color-popover-foreground: hsl(var(--popover-foreground));
-  --color-card: hsl(var(--card));
-  --color-card-foreground: hsl(var(--card-foreground));
-  --color-sidebar: hsl(var(--sidebar-background));
-  --color-sidebar-foreground: hsl(var(--sidebar-foreground));
-  --color-sidebar-primary: hsl(var(--sidebar-primary));
-  --color-sidebar-primary-foreground: hsl(var(--sidebar-primary-foreground));
-  --color-sidebar-accent: hsl(var(--sidebar-accent));
-  --color-sidebar-accent-foreground: hsl(var(--sidebar-accent-foreground));
-  --color-sidebar-border: hsl(var(--sidebar-border));
-  --color-sidebar-ring: hsl(var(--sidebar-ring));
-  --color-purple-400: #a78bfa;
-  --color-purple-500: #8b5cf6;
-  --color-purple-600: #7c3aed;
-  --color-purple-700: #6d28d9;
-  --color-purple-800: #5b21b6;
-  --color-purple-900: #4c1d95;
-  --color-pink-400: #f472b6;
-  --color-pink-500: #ec4899;
-  --color-amber-400: #fbbf24;
-  --color-amber-500: #f59e0b;
-  --radius-lg: var(--radius);
-  --radius-md: calc(var(--radius) - 2px);
-  --radius-sm: calc(var(--radius) - 4px);
-  --font-sans: Inter, sans-serif;
-  --font-display: "Space Grotesk", sans-serif;
-}
-
-/* Animations from tailwind.config.ts. */
-@theme {
-  --animate-accordion-down: accordion-down 0.2s ease-out;
-  --animate-accordion-up: accordion-up 0.2s ease-out;
-  --animate-fade-in: fade-in 0.5s ease-out;
-  --animate-fade-in-up: fade-in-up 0.6s ease-out;
-  --animate-scale-in: scale-in 0.3s ease-out;
-  --animate-slide-in-right: slide-in-right 0.3s ease-out;
-  --animate-shimmer: shimmer 2s linear infinite;
-  --animate-gradient-x: gradient-x 3s ease infinite;
-  --animate-float: float 3s ease-in-out infinite;
-  --animate-float-delayed: float-delayed 4s ease-in-out infinite;
-  --animate-pulse-glow: pulse-glow 2s ease-in-out infinite;
-  --animate-bounce-gentle: bounce-gentle 2s ease-in-out infinite;
-  --animate-gradient-text: gradient-text 3s ease infinite;
-  --animate-pulse-slow: pulse-slow 3s ease-in-out infinite;
-
-  @keyframes accordion-down {
-    from { height: 0; }
-    to { height: var(--radix-accordion-content-height); }
-  }
-  @keyframes accordion-up {
-    from { height: var(--radix-accordion-content-height); }
-    to { height: 0; }
-  }
-  @keyframes fade-in {
-    0% { opacity: 0; transform: translateY(10px); }
-    100% { opacity: 1; transform: translateY(0); }
-  }
-  @keyframes fade-in-up {
-    0% { opacity: 0; transform: translateY(20px); }
-    100% { opacity: 1; transform: translateY(0); }
-  }
-  @keyframes scale-in {
-    0% { transform: scale(0.95); opacity: 0; }
-    100% { transform: scale(1); opacity: 1; }
-  }
-  @keyframes slide-in-right {
-    0% { transform: translateX(100%); }
-    100% { transform: translateX(0); }
-  }
-  @keyframes shimmer {
-    0% { background-position: -200% 0; }
-    100% { background-position: 200% 0; }
-  }
-  @keyframes gradient-x {
-    0%, 100% { background-position: 0% 50%; }
-    50% { background-position: 100% 50%; }
-  }
-  @keyframes float {
-    0%, 100% { transform: translateY(0px); }
-    50% { transform: translateY(-20px); }
-  }
-  @keyframes float-delayed {
-    0%, 100% { transform: translateY(0px) translateX(0px); }
-    50% { transform: translateY(-15px) translateX(10px); }
-  }
-  @keyframes pulse-glow {
-    0%, 100% { box-shadow: 0 0 20px rgba(168, 85, 247, 0.4); }
-    50% { box-shadow: 0 0 40px rgba(168, 85, 247, 0.8); }
-  }
-  @keyframes bounce-gentle {
-    0%, 100% { transform: translateY(0); }
-    50% { transform: translateY(-5px); }
-  }
-  @keyframes gradient-text {
-    0%, 100% { background-position: 0% 50%; }
-    50% { background-position: 100% 50%; }
-  }
-  @keyframes pulse-slow {
-    0%, 100% { opacity: 1; }
-    50% { opacity: 0.7; }
-  }
-}
-
-/* darkMode: class. next-themes (App.tsx) sets .dark on <html>, dark by default. */
-@custom-variant dark (&:where(.dark, .dark *));
-
-/* container: centered, 2rem padding, at most 1400px wide. */
-@utility container {
-  margin-inline: auto;
-  padding-inline: 2rem;
-  max-width: none;
-  @media (width >= 1400px) {
-    max-width: 1400px;
-  }
-}
-
-/* Tailwind v3 defaults that v4 dropped, kept so the app looks and behaves as before:
-   borders default to gray-200, and buttons show a pointer cursor. */
-@layer base {
-  *,
-  ::after,
-  ::before,
-  ::backdrop,
-  ::file-selector-button {
-    border-color: var(--color-gray-200, currentcolor);
-  }
-
-  button:not(:disabled),
-  [role="button"]:not(:disabled) {
-    cursor: pointer;
-  }
-}
-
 /* === Royal Banjara brand palette === */
 :root {
   --background: 258 60% 8%;            /* deep purple #12082b */
@@ -217,16 +65,19 @@
   --sidebar-ring: 262 83% 66%;
 }
 
-/* === WHITE PATCH / TRANSPARENT BACKGROUND — GLOBAL FIX ===
-   1) html khud dark hai → kahin bhi paint miss ho to WHITE nahi dikhega
-   2) body gradient FIXED attachment → scroll/height kuch bhi ho, poora
-      viewport hamesha covered
-   3) 100dvh — Android WebView me 100vh GALAT (chhota) hota hai jisse neeche
-      white band dikh jata tha; dvh sahi visible height deta hai */
-/* Element rules live in the base layer so utility classes still win over them. */
+/* Tailwind v3 base defaults */
 @layer base {
+  *,
+  ::after,
+  ::before,
+  ::backdrop,
+  ::file-selector-button {
+    border-color: hsl(var(--border));
+  }
+
   html {
     background: #0c0620;
+    scroll-behavior: smooth;
   }
 
   body {
@@ -240,25 +91,122 @@
     min-height: 100vh;
     min-height: 100dvh;
   }
+
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+
+  input,
+  textarea,
+  select {
+    border-radius: 0.75rem;
+  }
+
+  input:focus,
+  textarea:focus,
+  select:focus {
+    outline: none;
+    box-shadow: 0 0 0 3px rgba(139, 92, 246, 0.2);
+  }
 }
+
+/* Container helper */
+.container {
+  margin-inline: auto;
+  padding-inline: 2rem;
+  width: 100%;
+}
+@media (min-width: 1400px) {
+  .container {
+    max-width: 1400px;
+  }
+}
+
+/* Keyframes & Animation utilities (converted from Tailwind v4 @theme) */
+@keyframes accordion-down {
+  from { height: 0; }
+  to { height: var(--radix-accordion-content-height); }
+}
+@keyframes accordion-up {
+  from { height: var(--radix-accordion-content-height); }
+  to { height: 0; }
+}
+@keyframes fade-in {
+  0% { opacity: 0; transform: translateY(10px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+@keyframes fade-in-up {
+  0% { opacity: 0; transform: translateY(20px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+@keyframes scale-in {
+  0% { transform: scale(0.95); opacity: 0; }
+  100% { transform: scale(1); opacity: 1; }
+}
+@keyframes slide-in-right {
+  0% { transform: translateX(100%); }
+  100% { transform: translateX(0); }
+}
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+@keyframes gradient-x {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-20px); }
+}
+@keyframes float-delayed {
+  0%, 100% { transform: translateY(0px) translateX(0px); }
+  50% { transform: translateY(-15px) translateX(10px); }
+}
+@keyframes pulse-glow {
+  0%, 100% { box-shadow: 0 0 20px rgba(168, 85, 247, 0.4); }
+  50% { box-shadow: 0 0 40px rgba(168, 85, 247, 0.8); }
+}
+@keyframes bounce-gentle {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-5px); }
+}
+@keyframes gradient-text {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
+@keyframes pulse-slow {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.7; }
+}
+
+.animate-accordion-down { animation: accordion-down 0.2s ease-out; }
+.animate-accordion-up { animation: accordion-up 0.2s ease-out; }
+.animate-fade-in { animation: fade-in 0.5s ease-out; }
+.animate-fade-in-up { animation: fade-in-up 0.6s ease-out; }
+.animate-scale-in { animation: scale-in 0.3s ease-out; }
+.animate-slide-in-right { animation: slide-in-right 0.3s ease-out; }
+.animate-shimmer { animation: shimmer 2s linear infinite; }
+.animate-gradient-x { animation: gradient-x 3s ease infinite; }
+.animate-float { animation: float 3s ease-in-out infinite; }
+.animate-float-delayed { animation: float-delayed 4s ease-in-out infinite; }
+.animate-pulse-glow { animation: pulse-glow 2s ease-in-out infinite; }
+.animate-bounce-gentle { animation: bounce-gentle 2s ease-in-out infinite; }
+.animate-gradient-text { animation: gradient-text 3s ease infinite; }
+.animate-pulse-slow { animation: pulse-slow 3s ease-in-out infinite; }
 
 #root {
   min-height: 100vh;
   min-height: 100dvh;
 }
 
-/* Tailwind ka min-h-screen bhi dvh use kare (mobile URL-bar / WebView fix) */
 .min-h-screen {
   min-height: 100vh;
   min-height: 100dvh;
 }
 
-/* === TRANSPARENT PATCH FIX (live website) ===
-   Kuch phone browsers / purane Android WebView me backdrop-filter kaam nahi
-   karta ya glitch karta hai — glass surfaces (header, sidebar, cards) wahan
-   see-through ya white patch dikh sakte hain. Aise browsers par har glass
-   surface SOLID dark ho jaata hai — design wahi rehta hai, bas blur chalta
-   nahi. Preview (laptop) aur website (phone) dono par ab same dikhega. */
+/* === TRANSPARENT PATCH FIX (live website) === */
 @supports not ((backdrop-filter: blur(2px)) or (-webkit-backdrop-filter: blur(2px))) {
   .backdrop-blur-sm,
   .backdrop-blur,
@@ -279,8 +227,7 @@
   }
 }
 
-/* === SONNER TOAST — hamesha SOLID (light-mode phone ya purane browser par
-   bhi see-through/blue na dikhe), blur bhi band === */
+/* === SONNER TOAST === */
 [data-sonner-toast] {
   background: #181031 !important;
   color: #f3f0fa !important;
@@ -292,7 +239,7 @@
 [data-sonner-toast] [data-description] { color: #b8a8d9 !important; }
 [data-sonner-toast] [data-title] { color: #f3f0fa !important; }
 
-/* === Select / input / dropdown — solid coloured, never transparent === */
+/* === Select / input / dropdown === */
 input,
 textarea,
 select {
@@ -301,27 +248,14 @@ select {
   border: 1px solid rgba(168, 85, 247, 0.35) !important;
 }
 
-@layer base {
-  input,
-  textarea,
-  select {
-    border-radius: 0.75rem;
-  }
-
-  input:focus,
-  textarea:focus, select:focus {
-    outline: none;
-    box-shadow: 0 0 0 3px rgba(139, 92, 246, 0.2);
-  }
-}
-
 input::placeholder,
 textarea::placeholder {
   color: rgba(243, 240, 250, 0.55) !important;
 }
 
 input:focus,
-textarea:focus, select:focus {
+textarea:focus,
+select:focus {
   border: 1px solid rgba(168, 85, 247, 0.65) !important;
 }
 
@@ -333,7 +267,6 @@ textarea:focus, select:focus {
   color: #f3f0fa;
 }
 
-/* Radix select items */
 [data-radix-select-item] {
   color: #f3f0fa;
 }
@@ -344,19 +277,16 @@ textarea:focus, select:focus {
   color: #fff;
 }
 
-/* Dropdown menu items */
 [data-radix-dropdown-menu-item]:hover {
   background: rgba(139, 92, 246, 0.2);
   color: #fff;
 }
 
-/* Option elements in native select */
 option {
   background-color: #241640 !important;
   color: #f3f0fa !important;
 }
 
-/* Select trigger buttons (shadcn Select) — solid background */
 button[role="combobox"] {
   background: linear-gradient(160deg, rgba(36, 22, 64, 0.95), rgba(27, 11, 59, 0.95)) !important;
   color: #f3f0fa !important;
@@ -371,19 +301,12 @@ button[role="combobox"] svg {
   color: #c4b5fd;
 }
 
-/* Checkbox / radio accents */
 input[type="checkbox"],
 input[type="radio"] {
   accent-color: #8b5cf6;
 }
 
 /* === Decorative helpers === */
-.glass-morphism {
-  background: rgba(24, 14, 46, 0.78);
-  backdrop-filter: blur(14px);
-  border: 1px solid rgba(255, 255, 255, 0.12);
-}
-
 .glass-card {
   background: rgba(24, 14, 46, 0.78);
   backdrop-filter: blur(14px);
@@ -429,27 +352,42 @@ input[type="radio"] {
 }
 
 /* ================= Festival Theme ================= */
-/* Festival ke rang/gradients FestivalProvider runtime par CSS variables me set karta hai
-   (poora gradient ek variable me — taaki stylesheet compiler pareshan na ho).
-   Yahan sirf var() ka use hota hai, isliye har festival ka design alag dikhta hai. */
-
-/* ★ SMOOTH SCROLL FIX — festival home page aake nahi chalte, scroll me nahi
-   rukte: bhaari blur/backdrop layers band + scroll-behavior + GPU hints */
-@layer base {
-  html { scroll-behavior: smooth; }
-}
 .festival-hero {
+  position: relative;
+  overflow: hidden;
+  padding: 58px 20px 52px;
+  text-align: center;
+  background: var(--fest-hero-bg);
+  border-bottom: 1px solid var(--fest-hero-border);
+  box-shadow: inset 0 -30px 60px -30px var(--fest-glow);
   -webkit-transform: translateZ(0);
   transform: translateZ(0);
   will-change: auto;
   contain: paint;
 }
-.festival-hero-aurora { filter: blur(30px); opacity: 0.28; }
-.festival-hero-glow { opacity: 0.5; }
+.festival-hero-aurora {
+  position: absolute;
+  inset: -30%;
+  pointer-events: none;
+  background:
+    radial-gradient(45% 40% at 20% 30%, var(--fest-1), transparent 70%),
+    radial-gradient(40% 38% at 80% 20%, var(--fest-2), transparent 70%),
+    radial-gradient(48% 44% at 55% 85%, var(--fest-3), transparent 70%);
+  filter: blur(30px);
+  opacity: 0.28;
+  animation: festivalAurora 12s ease-in-out infinite alternate;
+}
+.festival-hero-glow {
+  position: absolute;
+  inset: -40%;
+  background: var(--fest-hero-glow-bg);
+  opacity: 0.5;
+  animation: festivalSpin 14s linear infinite;
+}
 @supports (content-visibility: auto) {
   .festival-hero { content-visibility: auto; contain-intrinsic-size: 720px; }
 }
-/* countdown — agle festival ka timer */
+
 .festival-countdown {
   position: relative;
   display: inline-flex;
@@ -485,14 +423,7 @@ input[type="radio"] {
 .festival-countdown-cell i { font-style: normal; font-size: 9.5px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--fest-accent); font-weight: 700; }
 .festival-countdot { color: var(--fest-accent); font-weight: 900; font-size: 18px; opacity: 0.8; }
 
-/* Banner ke neeche 46px jagah — fixed header/sidebar uske niche shift hote hain */
 body.festival-active { padding-top: 46px; }
-
-/* Poore page par festival ka rang — subtle glow layer CONTENT ke piche rehti hai.
-   FIX: pehle z-index 9990 tha — dialog/menu/options ke UPAR chadh jaati thi aur
-   sab transparent-dikhne lagta tha (login ke baad bhi). Ab z-index 30 hai —
-   header (50), sidebar (50), dialogs (50), dropdowns (50) sab iske UPAR
-   clean dikhte hain, festival ka rang sirf page content par dikhta hai. */
 body.festival-active::before {
   content: "";
   position: fixed;
@@ -501,21 +432,17 @@ body.festival-active::before {
   z-index: 30;
   background: var(--fest-bg-overlay);
 }
-
-/* Site-wide festival styling — scrollbar, text selection */
 body.festival-active ::selection { background: var(--fest-2-mid); }
 body.festival-active ::-webkit-scrollbar-thumb {
   background: var(--fest-scrollbar-bg);
   border-radius: 999px;
 }
 
-/* Festival banner ke neeche lane wale elements (warna banner menu chhupa deta hai) */
 body.festival-active .fest-shift { top: 46px; }
 body.festival-active .fest-shift-full { top: 46px; height: calc(100% - 46px); }
 body.festival-active .fest-sticky { top: 46px; }
 body.festival-active .fest-admin-aside { height: calc(100vh - 46px); }
 
-/* Top banner — har page par, festival ke rangon me */
 .festival-banner {
   position: fixed;
   top: 0; left: 0; right: 0;
@@ -559,7 +486,6 @@ body.festival-active .fest-admin-aside { height: calc(100vh - 46px); }
   100% { transform: translateY(62px) rotate(200deg); opacity: 0; }
 }
 
-/* Stylish gradient animated text (banner + hero title) */
 .festival-name-text {
   background: var(--fest-shimmer-bg);
   background-size: 250% 100%;
@@ -570,22 +496,6 @@ body.festival-active .fest-admin-aside { height: calc(100vh - 46px); }
 }
 @keyframes festivalShimmer { 0% { background-position: 0% 50%; } 100% { background-position: 250% 50%; } }
 
-/* Home page hero section — festival ke rangon me */
-.festival-hero {
-  position: relative;
-  overflow: hidden;
-  padding: 58px 20px 52px;
-  text-align: center;
-  background: var(--fest-hero-bg);
-  border-bottom: 1px solid var(--fest-hero-border);
-  box-shadow: inset 0 -30px 60px -30px var(--fest-glow);
-}
-.festival-hero-glow {
-  position: absolute;
-  inset: -40%;
-  background: var(--fest-hero-glow-bg);
-  animation: festivalSpin 14s linear infinite;
-}
 .festival-hero-kicker {
   position: relative;
   color: var(--fest-accent);
@@ -631,7 +541,7 @@ body.festival-active .fest-admin-aside { height: calc(100vh - 46px); }
 }
 @keyframes festivalSpin { to { transform: rotate(360deg); } }
 
-/* ===== Hero v2 — medallion + rings + CTA + wishes marquee + lanterns ===== */
+/* ===== Hero v2 ===== */
 .festival-hero-medallion-wrap {
   position: relative;
   display: inline-flex;
@@ -741,19 +651,8 @@ body.festival-active .fest-admin-aside { height: calc(100vh - 46px); }
   from { transform: translateX(0); }
   to { transform: translateX(-50%); }
 }
-/* ===== Hero v3 — aurora + twinkles + badge + ribbon (aur stylish) ===== */
-.festival-hero-aurora {
-  position: absolute;
-  inset: -30%;
-  pointer-events: none;
-  background:
-    radial-gradient(45% 40% at 20% 30%, var(--fest-1), transparent 70%),
-    radial-gradient(40% 38% at 80% 20%, var(--fest-2), transparent 70%),
-    radial-gradient(48% 44% at 55% 85%, var(--fest-3), transparent 70%);
-  filter: blur(46px);
-  opacity: 0.34;
-  animation: festivalAurora 12s ease-in-out infinite alternate;
-}
+
+/* ===== Hero v3 ===== */
 @keyframes festivalAurora {
   0% { transform: translate(-3%, -2%) scale(1) rotate(-2deg); }
   50% { transform: translate(3%, 2%) scale(1.12) rotate(2deg); }
@@ -862,10 +761,6 @@ body.festival-active .fest-admin-aside { height: calc(100vh - 46px); }
   color: var(--fest-accent);
   font-weight: 700;
 }
-@media (prefers-reduced-motion: reduce) {
-  .festival-hero-aurora, .festival-twinkle, .festival-hero-badge,
-  .festival-hero-badge .festival-hero-badge-dot, .festival-ribbon-item { animation: none; }
-}
 
 @media (max-width: 480px) {
   .festival-hero-medallion { width: 72px; height: 72px; font-size: 34px; }
@@ -874,12 +769,14 @@ body.festival-active .fest-admin-aside { height: calc(100vh - 46px); }
 
 @media (prefers-reduced-motion: reduce) {
   .festival-banner, .festival-name-text, .festival-spark, .festival-fall,
-  .festival-hero-glow, .festival-confetti i { animation: none; }
-  .festival-hero-medallion, .festival-hero-ring,
-  .festival-marquee-track, .festival-lantern { animation: none; }
+  .festival-hero-glow, .festival-confetti i, .festival-hero-medallion,
+  .festival-hero-ring, .festival-marquee-track, .festival-lantern,
+  .festival-hero-aurora, .festival-twinkle, .festival-hero-badge,
+  .festival-hero-badge .festival-hero-badge-dot, .festival-ribbon-item,
+  .festival-announce-emoji, .festival-burst-piece { animation: none; }
 }
 
-/* ===== Festival announcement overlay — festival ON hote hi stylish announcement ===== */
+/* ===== Festival announcement overlay ===== */
 .festival-announce-backdrop {
   position: fixed;
   inset: 0;
@@ -977,13 +874,8 @@ body.festival-active .fest-admin-aside { height: calc(100vh - 46px); }
   8% { opacity: 1; }
   100% { transform: translateY(110vh) rotate(340deg); opacity: 0; }
 }
-@media (prefers-reduced-motion: reduce) {
-  .festival-announce-emoji, .festival-burst-piece { animation: none; }
-}
-/* ============================================================
-   SMOOTH PERF — mobile par heavy festival effects halka karo
-   (scroll/animation hang fix — GPU cost kam)
-   ============================================================ */
+
+/* SMOOTH PERF */
 .festival-confetti i,
 .festival-lantern,
 .festival-twinkle,
@@ -1004,168 +896,145 @@ body.festival-active .fest-admin-aside { height: calc(100vh - 46px); }
   .festival-lantern:nth-child(n+4) { display: none; }
 }
 
-/* Dashboard text clarity */
-.rb-bright .text-gray-300,.rb-bright .text-gray-400,.rb-bright .text-gray-500,.rb-bright .text-slate-300,.rb-bright .text-slate-400,.rb-bright .text-muted-foreground,.rb-bright .text-purple-300,.rb-bright .text-purple-400{color:#f5f3ff !important}
-.rb-bright .text-xs,.rb-bright .text-sm{font-weight:600}
-.rb-bright h1,.rb-bright h2,.rb-bright h3{color:#fff;text-shadow:0 1px 8px rgba(251,191,36,.35)}
-.rb-bright [class*="bg-white/"],.rb-bright [class*="border-purple"]{border-color:rgba(251,191,36,.35)}
+/* Dashboard text & card polish */
+.rb-bright { background-attachment: fixed; }
+.rb-bright .text-gray-300,
+.rb-bright .text-gray-400,
+.rb-bright .text-gray-500,
+.rb-bright .text-slate-300,
+.rb-bright .text-slate-400,
+.rb-bright .text-muted-foreground,
+.rb-bright .text-purple-300,
+.rb-bright .text-purple-400 { color: #f5f3ff !important; }
+.rb-bright .text-xs, .rb-bright .text-sm { font-weight: 600; }
+.rb-bright h1, .rb-bright h2, .rb-bright h3 { color: #fff; text-shadow: 0 1px 8px rgba(251, 191, 36, .35); letter-spacing: .01em; }
+.rb-bright h1 {
+  background: linear-gradient(90deg, #fde68a, #fbbf24 35%, #f0abfc 70%, #fff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+.rb-bright [class*="bg-white/"], .rb-bright [class*="border-purple"] { border-color: rgba(251, 191, 36, .35); }
 
-/* Premium card polish for dashboards */
-.rb-bright [class*="rounded-xl"][class*="border"],
-.rb-bright [class*="rounded-2xl"][class*="border"] {
-  box-shadow: 0 8px 30px -12px rgba(168, 85, 247, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.08);
-  transition: transform .25s ease, box-shadow .25s ease;
-}
-.rb-bright [class*="rounded-xl"][class*="border"]:hover,
-.rb-bright [class*="rounded-2xl"][class*="border"]:hover {
-  box-shadow: 0 14px 40px -10px rgba(251, 191, 36, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.12);
-}
-
-/* Premium polish for dashboards */
-.rb-bright [class*="rounded-xl"][class*="border"],
-.rb-bright [class*="rounded-2xl"][class*="border"]{
-  backdrop-filter: blur(10px);
-  box-shadow: 0 8px 30px -10px rgba(168,85,247,.45), inset 0 1px 0 rgba(255,255,255,.08);
-  transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease;
-}
-.rb-bright [class*="rounded-xl"][class*="border"]:hover,
-.rb-bright [class*="rounded-2xl"][class*="border"]:hover{
-  transform: translateY(-3px);
-  border-color: rgba(251,191,36,.55);
-  box-shadow: 0 14px 40px -10px rgba(251,191,36,.35), inset 0 1px 0 rgba(255,255,255,.12);
-}
-.rb-bright button[class*="gradient"]{ box-shadow: 0 6px 20px -6px rgba(236,72,153,.6); }
-.rb-bright ::-webkit-scrollbar{width:8px;height:8px}
-.rb-bright ::-webkit-scrollbar-thumb{background:linear-gradient(#a855f7,#f59e0b);border-radius:8px}
-
-/* Premium dashboard upgrade */
 .glass-morphism {
-  background: linear-gradient(145deg, rgba(255,255,255,0.09), rgba(255,255,255,0.02)) !important;
-  border: 1px solid rgba(251,191,36,0.22) !important;
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.09), rgba(255, 255, 255, 0.02)) !important;
+  border: 1px solid rgba(251, 191, 36, 0.22) !important;
   border-radius: 1.25rem !important;
-  box-shadow: 0 10px 40px -12px rgba(124,58,237,0.45), inset 0 1px 0 rgba(255,255,255,0.12) !important;
+  box-shadow: 0 10px 40px -12px rgba(124, 58, 237, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.12) !important;
   backdrop-filter: blur(16px);
   transition: transform .25s ease, box-shadow .25s ease;
 }
 .glass-morphism:hover {
   transform: translateY(-3px);
-  box-shadow: 0 18px 50px -10px rgba(251,191,36,0.35), inset 0 1px 0 rgba(255,255,255,0.18) !important;
+  box-shadow: 0 18px 50px -10px rgba(251, 191, 36, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.18) !important;
 }
 
-/* ===== Premium polish for all dashboard pages ===== */
-.rb-bright main > *, .rb-bright [class*="rounded-2xl"], .rb-bright [class*="rounded-xl"][class*="border"] {
+.rb-bright main > *,
+.rb-bright [class*="rounded-2xl"],
+.rb-bright [class*="rounded-xl"][class*="border"] {
   backdrop-filter: blur(10px);
 }
-.rb-bright [data-slot="card"], .rb-bright .rounded-xl.border, .rb-bright .rounded-2xl.border {
-  border-color: rgba(251,191,36,.22) !important;
-  box-shadow: 0 8px 32px -12px rgba(124,58,237,.55), inset 0 1px 0 rgba(255,255,255,.08);
+.rb-bright main > div:first-of-type {
+  backdrop-filter: blur(14px);
+  box-shadow: 0 10px 40px -10px rgba(168, 85, 247, .55), inset 0 1px 0 rgba(255, 255, 255, .2);
+}
+.rb-bright [data-slot="card"],
+.rb-bright .rounded-xl.border,
+.rb-bright .rounded-2xl.border,
+.rb-bright [class*="rounded-xl"][class*="border"],
+.rb-bright [class*="rounded-2xl"][class*="border"] {
+  border-color: rgba(251, 191, 36, .22) !important;
+  box-shadow: 0 8px 32px -12px rgba(124, 58, 237, .55), inset 0 1px 0 rgba(255, 255, 255, .08);
   transition: transform .3s ease, box-shadow .3s ease, border-color .3s ease;
 }
-.rb-bright [data-slot="card"]:hover, .rb-bright .rounded-xl.border:hover, .rb-bright .rounded-2xl.border:hover {
+.rb-bright [data-slot="card"]:hover,
+.rb-bright .rounded-xl.border:hover,
+.rb-bright .rounded-2xl.border:hover,
+.rb-bright [class*="rounded-xl"][class*="border"]:hover,
+.rb-bright [class*="rounded-2xl"][class*="border"]:hover {
   transform: translateY(-3px);
-  border-color: rgba(251,191,36,.55) !important;
-  box-shadow: 0 16px 44px -10px rgba(236,72,153,.5), 0 0 24px -6px rgba(251,191,36,.35), inset 0 1px 0 rgba(255,255,255,.12);
-}
-.rb-bright h1 {
-  background: linear-gradient(90deg,#fde68a,#fbbf24 35%,#f0abfc 70%,#fff);
-  -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;
-  letter-spacing: .01em;
+  border-color: rgba(251, 191, 36, .55) !important;
+  box-shadow: 0 16px 44px -10px rgba(236, 72, 153, .5), 0 0 24px -6px rgba(251, 191, 36, .35), inset 0 1px 0 rgba(255, 255, 255, .12);
 }
 .rb-bright button:not(:disabled), .rb-bright a { transition: transform .2s ease, box-shadow .2s ease, filter .2s ease; }
-.rb-bright button[class*="bg-gradient"]:hover { transform: translateY(-1px) scale(1.02); filter: brightness(1.1); box-shadow: 0 8px 24px -6px rgba(251,191,36,.5); }
+.rb-bright button:not(:disabled):active { transform: scale(.97); }
+.rb-bright button[class*="gradient"],
+.rb-bright button[class*="bg-gradient"]:hover {
+  transform: translateY(-1px) scale(1.02);
+  filter: brightness(1.1);
+  box-shadow: 0 8px 24px -6px rgba(251, 191, 36, .5);
+}
 .rb-bright ::-webkit-scrollbar { width: 8px; height: 8px; }
-.rb-bright ::-webkit-scrollbar-thumb { background: linear-gradient(#fbbf24,#a855f7); border-radius: 8px; }
-.rb-bright ::-webkit-scrollbar-track { background: rgba(255,255,255,.04); }
-@keyframes rbFadeUp { from { opacity:0; transform: translateY(14px);} to {opacity:1; transform:none;} }
+.rb-bright ::-webkit-scrollbar-thumb { background: linear-gradient(#fbbf24, #a855f7); border-radius: 8px; }
+.rb-bright ::-webkit-scrollbar-track { background: rgba(255, 255, 255, .04); }
+
+@keyframes rbFadeUp { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+@keyframes rbfade { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+.rb-bright main { animation: rbfade .5s ease both; }
 .rb-bright main > * { animation: rbFadeUp .5s ease both; }
 
-/* ===== Premium dashboard polish ===== */
-.rb-bright{background-attachment:fixed}
-.rb-bright main>div:first-of-type{backdrop-filter:blur(14px);box-shadow:0 10px 40px -10px rgba(168,85,247,.55),inset 0 1px 0 rgba(255,255,255,.2)}
-.rb-bright [class*="rounded-xl"][class*="border"],
-.rb-bright [class*="rounded-2xl"][class*="border"]{
-  backdrop-filter:blur(10px);
-  box-shadow:0 8px 30px -12px rgba(0,0,0,.6),inset 0 1px 0 rgba(255,255,255,.12);
-  transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease}
-.rb-bright [class*="rounded-xl"][class*="border"]:hover,
-.rb-bright [class*="rounded-2xl"][class*="border"]:hover{
-  box-shadow:0 18px 45px -14px rgba(251,191,36,.35),0 0 0 1px rgba(251,191,36,.45)}
-.rb-bright h1,.rb-bright h2{letter-spacing:.01em}
-.rb-bright button:not(:disabled){transition:transform .15s ease,filter .2s ease}
-.rb-bright button:not(:disabled):active{transform:scale(.97)}
-.rb-bright ::-webkit-scrollbar{width:8px;height:8px}
-.rb-bright ::-webkit-scrollbar-thumb{background:linear-gradient(#a855f7,#fbbf24);border-radius:8px}
-.rb-bright main{animation:rbfade .5s ease both}
-@keyframes rbfade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
-
-/* Premium polish for dashboard tiles/tables/inputs */
-main table{border-radius:14px;overflow:hidden}
-main input,main select,main textarea{backdrop-filter:blur(6px);transition:box-shadow .2s}
-main input:focus,main select:focus,main textarea:focus{box-shadow:0 0 0 2px rgba(251,191,36,.45)}
-main h1,main h2{letter-spacing:-.01em}
+main table { border-radius: 14px; overflow: hidden; }
+main input, main select, main textarea { backdrop-filter: blur(6px); transition: box-shadow .2s; }
+main input:focus, main select:focus, main textarea:focus { box-shadow: 0 0 0 2px rgba(251, 191, 36, .45); }
+main h1, main h2 { letter-spacing: -.01em; }
 
 /* ===== Ultra premium dashboard tiles ===== */
-.rb-tool { backdrop-filter: blur(12px); }
-.rb-tool:hover { box-shadow: 0 18px 45px -12px rgba(168,85,247,.55), inset 0 1px 0 rgba(255,255,255,.18); }
-.rb-shine { background: linear-gradient(105deg, transparent 40%, rgba(255,255,255,.16) 48%, rgba(255,255,255,.28) 50%, rgba(255,255,255,.16) 52%, transparent 60%); transform: translateX(-120%); transition: transform .7s ease; }
+.rb-tool { backdrop-filter: blur(12px); transform-style: preserve-3d; perspective: 800px; will-change: transform; }
+.rb-tool:hover { box-shadow: 0 18px 45px -12px rgba(168, 85, 247, .55), inset 0 1px 0 rgba(255, 255, 255, .18); }
+.rb-shine { background: linear-gradient(105deg, transparent 40%, rgba(255, 255, 255, .16) 48%, rgba(255, 255, 255, .28) 50%, rgba(255, 255, 255, .16) 52%, transparent 60%); transform: translateX(-120%); transition: transform .7s ease; }
 .rb-tool:hover .rb-shine { transform: translateX(120%); }
 .rb-glow { filter: blur(14px); }
-@keyframes rbPulseGlow { 0%,100% { opacity:.35; } 50% { opacity:.7; } }
+@keyframes rbPulseGlow { 0%, 100% { opacity: .35; } 50% { opacity: .7; } }
 .rb-stat:hover .rb-stat-orb { animation: rbPulseGlow 1.8s ease-in-out infinite; }
-.rb-stat-num { background: linear-gradient(90deg,#fff,#f0abfc); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
-.rb-stat::after { content:''; position:absolute; inset:0; border-radius:inherit; background: linear-gradient(180deg, rgba(255,255,255,.08), transparent 45%); pointer-events:none; }
-
-/* ===== 3D premium tiles ===== */
-.rb-tool { transform-style: preserve-3d; perspective: 800px; will-change: transform; }
-.rb-icon3d { filter: drop-shadow(0 6px 14px rgba(0,0,0,.5)); }
+.rb-stat-num { background: linear-gradient(90deg, #fff, #f0abfc); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
+.rb-stat::after { content: ''; position: absolute; inset: 0; border-radius: inherit; background: linear-gradient(180deg, rgba(255, 255, 255, .08), transparent 45%); pointer-events: none; }
+.rb-icon3d { filter: drop-shadow(0 6px 14px rgba(0, 0, 0, .5)); }
 .rb-topline { opacity: 0; transition: opacity .3s ease; }
 .rb-tool:hover .rb-topline { opacity: 1; }
 
 /* ===== 3D Ultra premium round 3 ===== */
-@keyframes rbFloat { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-4px); } }
+@keyframes rbFloat { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-4px); } }
 .rb-float { animation: rbFloat 4.5s ease-in-out infinite; }
 .rb-float2 { animation: rbFloat 5.5s ease-in-out .6s infinite; }
 @keyframes rbConicSpin { to { --rb-ang: 360deg; } }
 @property --rb-ang { syntax: '<angle>'; initial-value: 0deg; inherits: false; }
 .rb-conic-border::before {
-  content:''; position:absolute; inset:-1.5px; border-radius:inherit; z-index:-1;
-  background: conic-gradient(from var(--rb-ang), rgba(251,191,36,.9), rgba(236,72,153,.9), rgba(139,92,246,.9), rgba(251,191,36,.9));
-  animation: rbConicSpin 5s linear infinite; opacity:.75;
+  content: ''; position: absolute; inset: -1.5px; border-radius: inherit; z-index: -1;
+  background: conic-gradient(from var(--rb-ang), rgba(251, 191, 36, .9), rgba(236, 72, 153, .9), rgba(139, 92, 246, .9), rgba(251, 191, 36, .9));
+  animation: rbConicSpin 5s linear infinite; opacity: .75;
 }
-.rb-conic-border { position:relative; z-index:0; }
+.rb-conic-border { position: relative; z-index: 0; }
 .rb-conic-border::after {
-  content:''; position:absolute; inset:0; border-radius:inherit; z-index:-1;
+  content: ''; position: absolute; inset: 0; border-radius: inherit; z-index: -1;
   background: linear-gradient(160deg, #1b0b3b, #2b0d4e 60%, #1a0a2e);
 }
-@keyframes rbGradShift { 0%,100% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } }
+@keyframes rbGradShift { 0%, 100% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } }
 .rb-anim-bg { background-size: 220% 220%; animation: rbGradShift 9s ease infinite; }
-.rb-tool3d { transition: transform .35s cubic-bezier(.22,1,.36,1), box-shadow .35s ease, border-color .3s; will-change: transform; transform-style: preserve-3d; }
+.rb-tool3d { transition: transform .35s cubic-bezier(.22, 1, .36, 1), box-shadow .35s ease, border-color .3s; will-change: transform; transform-style: preserve-3d; }
 .rb-tool3d:hover {
   transform: translateY(-10px) rotateX(7deg) rotateY(-7deg) scale(1.045);
-  box-shadow: 0 26px 60px -14px rgba(168,85,247,.7), 0 10px 26px -8px rgba(0,0,0,.7), inset 0 1px 0 rgba(255,255,255,.22);
+  box-shadow: 0 26px 60px -14px rgba(168, 85, 247, .7), 0 10px 26px -8px rgba(0, 0, 0, .7), inset 0 1px 0 rgba(255, 255, 255, .22);
 }
-.rb-icon3d2 { transition: transform .35s cubic-bezier(.22,1,.36,1); filter: drop-shadow(0 8px 18px rgba(0,0,0,.55)); }
+.rb-icon3d2 { transition: transform .35s cubic-bezier(.22, 1, .36, 1); filter: drop-shadow(0 8px 18px rgba(0, 0, 0, .55)); }
 .rb-tool3d:hover .rb-icon3d2 { transform: scale(1.3) rotate(-14deg) translateZ(36px); }
-.rb-deep { text-shadow: 0 2px 10px rgba(0,0,0,.6); }
-@keyframes rbSparkle { 0%,100% { opacity:.2; transform: scale(.8); } 50% { opacity:1; transform: scale(1.2); } }
-.rb-sparkle { animation: rbSparkle 2.2s ease-in-out infinite; }
-@keyframes rbSparkle { 0%,100% { opacity:.2; transform: scale(.8); } 50% { opacity:1; transform: scale(1.2); } }
+.rb-deep { text-shadow: 0 2px 10px rgba(0, 0, 0, .6); }
+@keyframes rbSparkle { 0%, 100% { opacity: .2; transform: scale(.8); } 50% { opacity: 1; transform: scale(1.2); } }
 .rb-sparkle { animation: rbSparkle 2.2s ease-in-out infinite; }
 
 /* ——— Email Center premium (rbm-*) ——— */
-@keyframes rbmAuroraShift { 0%,100% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } }
+@keyframes rbmAuroraShift { 0%, 100% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } }
 .rbm-aurora { background-size: 250% 250%; animation: rbmAuroraShift 10s ease infinite; }
 @keyframes rbmBeam { 0% { transform: translateX(-100%) skewX(-12deg); } 100% { transform: translateX(320%) skewX(-12deg); } }
 .rbm-beam { animation: rbmBeam 4.5s ease-in-out infinite; }
-@keyframes rbmRingPulse { 0%,100% { box-shadow: 0 0 0 0 rgba(34,211,238,.45), 0 12px 30px -6px rgba(0,0,0,.6); } 50% { box-shadow: 0 0 0 10px rgba(34,211,238,0), 0 12px 30px -6px rgba(0,0,0,.6); } }
+@keyframes rbmRingPulse { 0%, 100% { box-shadow: 0 0 0 0 rgba(34, 211, 238, .45), 0 12px 30px -6px rgba(0, 0, 0, .6); } 50% { box-shadow: 0 0 0 10px rgba(34, 211, 238, 0), 0 12px 30px -6px rgba(0, 0, 0, .6); } }
 .rbm-ring { animation: rbmRingPulse 2.6s ease-in-out infinite; }
-.rbm-stat { transition: transform .35s cubic-bezier(.22,1,.36,1), box-shadow .35s ease, border-color .3s ease; will-change: transform; }
-.rbm-stat:hover { transform: translateY(-6px) scale(1.03) perspective(600px) rotateX(3deg); box-shadow: 0 24px 50px -18px rgba(0,0,0,.8); }
+.rbm-stat { transition: transform .35s cubic-bezier(.22, 1, .36, 1), box-shadow .35s ease, border-color .3s ease; will-change: transform; }
+.rbm-stat:hover { transform: translateY(-6px) scale(1.03) perspective(600px) rotateX(3deg); box-shadow: 0 24px 50px -18px rgba(0, 0, 0, .8); }
 .rbm-stat:hover .rbm-stat-icon { transform: scale(1.25) rotate(10deg); }
-.rbm-stat-icon { transition: transform .35s cubic-bezier(.22,1,.36,1); filter: drop-shadow(0 6px 14px rgba(0,0,0,.5)); }
-@keyframes rbmTicker { 0%,100% { opacity:.5; } 50% { opacity:1; } }
+.rbm-stat-icon { transition: transform .35s cubic-bezier(.22, 1, .36, 1); filter: drop-shadow(0 6px 14px rgba(0, 0, 0, .5)); }
+@keyframes rbmTicker { 0%, 100% { opacity: .5; } 50% { opacity: 1; } }
 .rbm-ticker { animation: rbmTicker 2s ease-in-out infinite; }
-.rbm-glass { background: linear-gradient(160deg, rgba(255,255,255,.08), rgba(255,255,255,.02)); backdrop-filter: blur(12px); border: 1px solid rgba(255,255,255,.12); }
-.rbm-glass:hover { border-color: rgba(255,255,255,.25); }
-@keyframes rbmShineSweep { 0% { transform: translateX(-130%); } 55%,100% { transform: translateX(260%); } }
+.rbm-glass { background: linear-gradient(160deg, rgba(255, 255, 255, .08), rgba(255, 255, 255, .02)); backdrop-filter: blur(12px); border: 1px solid rgba(255, 255, 255, .12); }
+.rbm-glass:hover { border-color: rgba(255, 255, 255, .25); }
+@keyframes rbmShineSweep { 0% { transform: translateX(-130%); } 55%, 100% { transform: translateX(260%); } }
 .rbm-sweep { animation: rbmShineSweep 3.4s ease-in-out infinite; }
