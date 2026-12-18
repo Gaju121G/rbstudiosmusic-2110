@@ -401,7 +401,7 @@ Could you provide more details? Or try asking about pricing, distribution, royal
             </div>
 
             {/* Messages */}
-            <div className="h-80 overflow-y-auto p-4 space-y-3 bg-gradient-to-b from-white to-purple-50/30">
+            <div className="h-80 overflow-y-auto p-4 space-y-3 bg-gradient-to-b from-[#0b0418] to-[#160826]">
               {aiMessages.map((msg, idx) => (
                 <div
                   key={idx}
@@ -410,11 +410,11 @@ Could you provide more details? Or try asking about pricing, distribution, royal
                   <div
                     className={`max-w-[85%] rounded-2xl px-4 py-3 ${
                       msg.role === 'user'
-                        ? 'bg-gradient-to-r from-violet-600 to-purple-600 text-white shadow-lg shadow-purple-500/20'
-                        : 'bg-white border border-purple-100 text-gray-800 shadow-lg'
+                        ? 'bg-gradient-to-r from-amber-400 to-yellow-500 text-[#241033] font-medium shadow-lg shadow-amber-500/30'
+                        : 'bg-gradient-to-br from-[#1c0931] to-[#2a0e45] border border-amber-400/40 text-amber-50 shadow-xl shadow-purple-900/40'
                     }`}
                   >
-                    <p className="text-sm whitespace-pre-line leading-relaxed">{msg.content}</p>
+                    <p className="text-sm whitespace-pre-line leading-relaxed">{String(msg.content).replace(/\*\*/g, "").replace(/^\s*\*\s+/gm, "• ").replace(/\*/g, "")}</p>
                     <p className={`text-xs mt-1 ${msg.role === 'user' ? 'text-white/70' : 'text-gray-400'}`}>
                       {msg.timestamp.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })}
                     </p>
@@ -423,7 +423,7 @@ Could you provide more details? Or try asking about pricing, distribution, royal
               ))}
               {aiIsTyping && (
                 <div className="flex justify-start">
-                  <div className="bg-white border border-purple-100 rounded-2xl px-4 py-3 shadow-lg">
+                  <div className="bg-[#1c0931] border border-amber-400/40 rounded-2xl px-4 py-3 shadow-lg animate-pulse">
                     <div className="flex gap-1">
                       <div className="w-2 h-2 bg-purple-400 rounded-full" />
                       <div className="w-2 h-2 bg-purple-400 rounded-full" />
