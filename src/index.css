@@ -1045,3 +1045,16 @@ main h1, main h2 { letter-spacing: -.01em; }
 a[href*="kliv.dev"],a[href*="kliv.site"]:not([data-keep]) {
   display: none !important; visibility: hidden !important; opacity: 0 !important; pointer-events: none !important;
 }
+
+/* Never show transparent gradient text: force solid, readable colour everywhere */
+.bg-clip-text.text-transparent,
+.text-transparent.bg-clip-text,
+.group:hover .group-hover\:text-transparent,
+[class*="group-hover:text-transparent"]:hover {
+  color: #f3e8ff !important;
+  -webkit-text-fill-color: #f3e8ff !important;
+  background-image: none !important;
+  -webkit-background-clip: border-box !important;
+  background-clip: border-box !important;
+  text-shadow: 0 1px 10px rgba(168, 85, 247, 0.45);
+}
