@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Royal Banjara Studio - Music Distribution Platform</title>
     <meta name="description" content="Distribute your music to 150+ streaming platforms worldwide. Professional music distribution for artists and labels." />
+    <script>(function(){var re=/(created|made)\s+with\s+kliv/i;function bad(e){if(!e||e.nodeType!==1)return false;var h=e.getAttribute("href")||"";var t=(e.id+" "+e.className).toString();return /kliv\.(dev|site)/.test(h)||/kliv-badge|made-with-kliv|created-with-kliv/i.test(t)||(e.children.length<4&&re.test(e.textContent||"")&&getComputedStyle(e).position==="fixed")}function sweep(r){if(!r.querySelectorAll)return;if(bad(r)&&r!==document.body&&r!==document.documentElement)r.remove();r.querySelectorAll("a,div,span,iframe").forEach(function(e){if(e.closest("#root")&&!/kliv\.(dev|site)/.test(e.getAttribute("href")||"")&&!/kliv-badge/i.test(e.className+""))return;if(bad(e))e.remove()})}new MutationObserver(function(m){m.forEach(function(x){x.addedNodes.forEach(function(n){if(n.nodeType===1)sweep(n)})})}).observe(document.documentElement,{childList:true,subtree:true});window.addEventListener("load",function(){sweep(document.body)})})();</script>
   </head>
   <body>
     <div id="root"></div>

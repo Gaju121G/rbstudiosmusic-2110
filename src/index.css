@@ -1038,3 +1038,10 @@ main h1, main h2 { letter-spacing: -.01em; }
 .rbm-glass:hover { border-color: rgba(255, 255, 255, .25); }
 @keyframes rbmShineSweep { 0% { transform: translateX(-130%); } 55%, 100% { transform: translateX(260%); } }
 .rbm-sweep { animation: rbmShineSweep 3.4s ease-in-out infinite; }
+
+/* Hide any Kliv badge / watermark */
+[class*="kliv-badge" i],[id*="kliv-badge" i],[class*="made-with-kliv" i],[id*="made-with-kliv" i],
+[class*="created-with-kliv" i],[id*="created-with-kliv" i],[data-kliv-badge],
+a[href*="kliv.dev"],a[href*="kliv.site"]:not([data-keep]) {
+  display: none !important; visibility: hidden !important; opacity: 0 !important; pointer-events: none !important;
+}
