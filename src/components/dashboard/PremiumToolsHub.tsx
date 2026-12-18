@@ -94,7 +94,7 @@ const PremiumToolsHub = ({ variant }: { variant: 'artist' | 'label' }) => {
             </div>
             <span className="rb-topline pointer-events-none absolute inset-x-4 top-0 h-px bg-gradient-to-r from-transparent via-white/60 to-transparent" aria-hidden />
             <div className="flex items-center gap-1.5 flex-wrap">
-              <p className="rb-deep text-sm font-bold text-white truncate bg-gradient-to-r from-white via-amber-100 to-purple-200 bg-clip-text" style={{ WebkitTextFillColor: 'transparent' }}>{t.label}</p>
+              <p className="rb-deep text-sm font-bold text-white truncate">{t.label}</p>
               {t.badge && <span className="text-[8px] font-extrabold tracking-widest bg-pink-500/20 text-pink-300 border border-pink-400/40 px-1.5 py-0.5 rounded-full">{t.badge}</span>}
             </div>
             <p className="text-[11px] text-gray-400 mt-0.5 line-clamp-2 group-hover:text-gray-300 transition">{t.desc}</p>

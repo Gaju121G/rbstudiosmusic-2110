@@ -213,7 +213,7 @@ const NoticeBoard = ({ userType = 'label' }: NoticeBoardProps) => {
               )}
             </div>
             <div className="min-w-0">
-              <h2 className="text-xl sm:text-3xl font-extrabold bg-gradient-to-r from-amber-200 via-yellow-400 to-amber-200 bg-clip-text text-transparent flex items-center gap-2">
+              <h2 className="text-xl sm:text-3xl font-extrabold text-amber-200 flex items-center gap-2">
                 Notice Board
                 <Sparkles className="w-5 h-5 text-amber-300 animate-pulse shrink-0" />
               </h2>
