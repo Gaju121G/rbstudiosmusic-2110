@@ -77,6 +77,7 @@ const artistMenuGroups: MenuGroup[] = [
       { icon: DollarSign, label: 'Royalties', path: '/dashboard/royalties' },
       { icon: BarChart3, label: 'Streaming', path: '/dashboard/streaming-data' },
       { icon: Wallet, label: 'Withdrawals', path: '/dashboard/withdrawals-page' },
+      { icon: DollarSign, label: 'Payout History', path: '/dashboard/payout-history' },
     ],
   },
   {
@@ -148,6 +149,7 @@ const labelMenuGroups: MenuGroup[] = [
       { icon: DollarSign, label: 'Royalties', path: '/dashboard/royalties' },
       { icon: BarChart3, label: 'Streaming', path: '/dashboard/streaming-data' },
       { icon: Wallet, label: 'Withdrawals', path: '/dashboard/withdrawals-page' },
+      { icon: DollarSign, label: 'Payout History', path: '/dashboard/payout-history' },
     ],
   },
   {

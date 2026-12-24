@@ -46,6 +46,7 @@ const Profile = lazy(() => import("./pages/Profile"));
 const KYCPage = lazy(() => import("./pages/KYCPage"));
 const Releases = lazy(() => import("./pages/Releases"));
 const Royalties = lazy(() => import("./pages/Royalties"));
+const PayoutHistory = lazy(() => import("./pages/PayoutHistory"));
 const RevenueImportPage = lazy(() => import("./pages/RevenueImportPage"));
 const AdminDeviceSecurityPage = lazy(() => import("./pages/AdminDeviceSecurityPage"));
 const Settings = lazy(() => import("./pages/Settings"));
@@ -154,6 +155,7 @@ const App = () => (
             <Route path="/dashboard/profile" element={<ProtectedRoute><Profile /></ProtectedRoute>} />
             <Route path="/dashboard/releases" element={<ProtectedRoute><Releases /></ProtectedRoute>} />
             <Route path="/dashboard/royalties" element={<ProtectedRoute><Royalties /></ProtectedRoute>} />
+            <Route path="/dashboard/payout-history" element={<ProtectedRoute><PayoutHistory /></ProtectedRoute>} />
             <Route path="/dashboard/settings" element={<ProtectedRoute><Settings /></ProtectedRoute>} />
             <Route path="/dashboard/songlinks" element={<ProtectedRoute><SongLinks /></ProtectedRoute>} />
             <Route path="/dashboard/support" element={<ProtectedRoute><Support /></ProtectedRoute>} />
