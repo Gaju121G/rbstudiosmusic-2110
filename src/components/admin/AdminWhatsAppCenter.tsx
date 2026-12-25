@@ -856,7 +856,7 @@ export default function AdminWhatsAppCenter() {
             <span key={a} className="text-[10px] px-2 py-0.5 rounded-full bg-green-500/10 border border-green-500/25 text-green-300">{a}</span>
           ))}
         </div>
-        <p className="text-[10px] text-gray-500 mt-2">Har message ke saath: 🎵 Aapka music, hamari zimmedari. — Royal Banjara Studio Music Distribution Company · www.rbstudiosmusic.site</p>
+        <p className="text-[10px] text-gray-500 mt-2">Har message ke saath: 🎵 Aapka music, hamari zimmedari. — Royal Banjara Studio Music Distribution Company · www.rbstudiosmusic.us.ci</p>
       </div>
 
       {/* admin ka apna WhatsApp */}

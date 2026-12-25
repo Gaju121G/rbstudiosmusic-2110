@@ -3,7 +3,7 @@
 // Telegram bots par per-message koi charge nahi, koi window nahi, koi limit nahi.
 
 export const TG_COMPANY = 'Royal Banjara Studio Music Distribution Company';
-export const TG_SITE = 'www.rbstudiosmusic.site';
+export const TG_SITE = 'www.rbstudiosmusic.us.ci';
 export const TG_BOTFATHER_URL = 'https://t.me/BotFather';
 
 export const TG_SETUP_STEPS: string[] = [

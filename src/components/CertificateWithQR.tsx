@@ -195,7 +195,7 @@ export default function CertificateWithQR({ data, isOpen, onClose }: Certificate
     // Footer
     pdf.setFontSize(8);
     pdf.setTextColor(100, 100, 100);
-    pdf.text('www.rbstudiosmusic.site', width / 2, height - 18, { align: 'center' });
+    pdf.text('www.rbstudiosmusic.us.ci', width / 2, height - 18, { align: 'center' });
     
     pdf.save(`certificate-${data.certificateId}.pdf`);
   };
@@ -348,7 +348,7 @@ export default function CertificateWithQR({ data, isOpen, onClose }: Certificate
               </div>
             </div>
             {qrDataUrl && <img src={qrDataUrl} alt="QR" className="w-20 h-20 mx-auto rounded bg-white p-1 mt-4" />}
-            <p className="text-gray-500 text-xs">www.rbstudiosmusic.site</p>
+            <p className="text-gray-500 text-xs">www.rbstudiosmusic.us.ci</p>
           </div>
         </div>
       ),

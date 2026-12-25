@@ -287,7 +287,7 @@ ${agreement.rejection_reason ? `\nRejection Reason: ${agreement.rejection_reason
 
 ==============================================
 Generated from Royal Banjara Studio Dashboard
-Website: www.rbstudiosmusic.site
+Website: www.rbstudiosmusic.us.ci
 Date: ${new Date().toLocaleString()}
     `;
     

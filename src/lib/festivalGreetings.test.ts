@@ -78,7 +78,7 @@ describe('festivalGreetings — messages', () => {
     expect(wa).toContain('*Meera*');
     expect(wa).toContain('*Gandhi Jayanti*');
     expect(wa).toContain('Royal Banjara Studio Music Distribution Company');
-    expect(wa).toContain('www.rbstudiosmusic.site');
+    expect(wa).toContain('www.rbstudiosmusic.us.ci');
   });
 
   it('Email subject me festival ka naam aur company hai', () => {

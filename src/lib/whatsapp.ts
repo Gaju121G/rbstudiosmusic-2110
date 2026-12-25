@@ -4,7 +4,7 @@
 // Backup: UltraMsg (trial) aur CallMeBot (purana, bot ab mostly silent hai).
 
 export const WA_COMPANY = 'Royal Banjara Studio Music Distribution Company';
-export const WA_SITE = 'www.rbstudiosmusic.site';
+export const WA_SITE = 'www.rbstudiosmusic.us.ci';
 export const CALLMEBOT_NUMBER = '+34 644 66 32 62';
 export const WA_GREENAPI_SIGNUP = 'https://console.green-api.com';
 export const WA_ULTRAMSG_SIGNUP = 'https://ultramsg.com';

@@ -112,7 +112,7 @@ Let's make your music reach millions! 🔥
 Best regards,
 Royal Banjara Studio Team
 📧 support@rbstudiosmusic.site
-🌐 www.rbstudiosmusic.site
+🌐 www.rbstudiosmusic.us.ci
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━`,
     type: 'welcome',
     icon: Star,

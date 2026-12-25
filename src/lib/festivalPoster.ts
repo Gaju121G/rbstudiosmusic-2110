@@ -28,7 +28,7 @@ export const POSTER_SIZES: PosterSize[] = [
 
 export const COMPANY_NAME = 'ROYAL BANJARA STUDIO';
 export const COMPANY_TAGLINE = 'Music Distribution • Artist & Label Partner';
-export const COMPANY_SITE = 'www.rbstudiosmusic.site';
+export const COMPANY_SITE = 'www.rbstudiosmusic.us.ci';
 export const LOGO_URL = '/content/brand/rb-logo.png';
 
 const GOLD = '#d4af37';

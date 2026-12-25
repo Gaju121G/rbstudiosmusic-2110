@@ -69,7 +69,7 @@ describe('whatsapp library v2', () => {
   it('branded text me poora company naam + site aata hai', () => {
     const t = waBrandedText('Test Update');
     expect(t).toContain('Royal Banjara Studio Music Distribution Company');
-    expect(t).toContain('www.rbstudiosmusic.site');
+    expect(t).toContain('www.rbstudiosmusic.us.ci');
   });
 
   // @kliv-spec-derived — user intent: "free api key add karo, real working" —

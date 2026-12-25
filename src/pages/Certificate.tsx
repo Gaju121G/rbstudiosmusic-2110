@@ -479,7 +479,7 @@ const Certificate = () => {
     // Website footer
     doc.setFontSize(8);
     doc.setTextColor(100, 100, 100);
-    doc.text('www.rbstudiosmusic.site | Verified Digital Certificate', 148.5, 207, { align: 'center' });
+    doc.text('www.rbstudiosmusic.us.ci | Verified Digital Certificate', 148.5, 207, { align: 'center' });
 
     // Save
     doc.save(`RBS_Certificate_${certificateRequest.user_name?.replace(/\s+/g, '_') || 'certificate'}.pdf`);
@@ -992,7 +992,7 @@ const Certificate = () => {
                   </div>
                   
                   {/* Website */}
-                  <p className="text-gray-600 text-xs">www.rbstudiosmusic.site • Verified Digital Certificate</p>
+                  <p className="text-gray-600 text-xs">www.rbstudiosmusic.us.ci • Verified Digital Certificate</p>
                 </div>
               </div>
             </div>

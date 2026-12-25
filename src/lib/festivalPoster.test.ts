@@ -127,11 +127,11 @@ describe('poster branding', () => {
   });
 });
 
-// @kliv-spec-derived — user intent: "festival theme poster www.rbstudiosmusic.site dalo"
+// @kliv-spec-derived — user intent: "festival theme poster www.rbstudiosmusic.us.ci dalo"
 describe('poster branding', () => {
-  it('poster me official website www.rbstudiosmusic.site hi aata hai', async () => {
+  it('poster me official website www.rbstudiosmusic.us.ci hi aata hai', async () => {
     const mod = await import('./festivalPoster');
-    expect(mod.COMPANY_SITE).toBe('www.rbstudiosmusic.site');
+    expect(mod.COMPANY_SITE).toBe('www.rbstudiosmusic.us.ci');
     expect(mod.COMPANY_NAME).toBe('ROYAL BANJARA STUDIO');
   });
 

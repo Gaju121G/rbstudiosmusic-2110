@@ -156,7 +156,7 @@ export default function AdminAnnouncementCenter() {
           <div className="mt-2.5 bg-black/40 rounded-lg p-2.5">
             <p className="text-white/95 text-xs leading-relaxed whitespace-pre-line">{message || 'Aapka message yahan dikhega…'}</p>
           </div>
-          <p className="text-[9px] text-white/70 mt-2">ROYAL BANJARA STUDIO · www.rbstudiosmusic.site</p>
+          <p className="text-[9px] text-white/70 mt-2">ROYAL BANJARA STUDIO · www.rbstudiosmusic.us.ci</p>
         </div>
       </div>
 

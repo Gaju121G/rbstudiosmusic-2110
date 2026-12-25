@@ -17,7 +17,7 @@ export interface FestivalSeedRow {
 export const FESTIVAL_SEED = SEED as FestivalSeedRow[];
 
 export const COMPANY = 'Royal Banjara Studio Music Distribution Company';
-export const SITE = 'www.rbstudiosmusic.site';
+export const SITE = 'www.rbstudiosmusic.us.ci';
 export const LOGO_URL = 'https://rbstudiosmusic.kliv.site/content/brand/rb-logo-email.png';
 
 /** IST me aaj ki date (server/client kahin bhi chale, India time se chalega) */

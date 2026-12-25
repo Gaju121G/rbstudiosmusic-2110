@@ -1572,7 +1572,7 @@ const AdminDashboard = () => {
       void Promise.allSettled([
         functions.post('status-auto-notify', { action: 'account-approved', targetUserId: user.user_id }),
         functions.post('wa-notify', { action: 'notify', kind: 'welcome', targetUserId: user.user_id }),
-        phone ? functions.post('sms-send', { action: 'send', phone, message: `🎉 Welcome ${welcomeName}! Aapka Royal Banjara Studio account approve ho gaya hai. Ab login karke gaane upload karein: www.rbstudiosmusic.site` }) : Promise.resolve(null),
+        phone ? functions.post('sms-send', { action: 'send', phone, message: `🎉 Welcome ${welcomeName}! Aapka Royal Banjara Studio account approve ho gaya hai. Ab login karke gaane upload karein: www.rbstudiosmusic.us.ci` }) : Promise.resolve(null),
       ]);
       toast({ title: 'User Approved! Welcome Email + WhatsApp + SMS bhej diya ✅' });
       fetchData();

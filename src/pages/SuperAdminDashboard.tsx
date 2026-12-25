@@ -1304,7 +1304,7 @@ const SuperAdminDashboard = () => {
       <footer className="border-t border-white/10 py-6 text-center">
         <p className="text-xs text-gray-500 flex items-center justify-center gap-2">
           <ShieldCheck className="w-3.5 h-3.5" />
-          © Royal Banjara Studio Music Distribution Company — All Rights Reserved · www.rbstudiosmusic.site
+          © Royal Banjara Studio Music Distribution Company — All Rights Reserved · www.rbstudiosmusic.us.ci
         </p>
       </footer>
     </div>
