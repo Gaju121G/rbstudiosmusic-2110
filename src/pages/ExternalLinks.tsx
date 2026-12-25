@@ -20,7 +20,7 @@ const externalLinks = [
   {
     title: 'Official Website',
     description: 'Visit Royal Banjara Studio official website',
-    url: 'https://rbstudiosmusic.site',
+    url: 'https://www.rbstudiosmusic.us.ci',
     icon: Globe,
     gradient: 'from-violet-500 to-purple-600',
     iconBg: 'bg-violet-500/20',

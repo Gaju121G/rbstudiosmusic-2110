@@ -68,7 +68,7 @@ describe('festivalGreetings — messages', () => {
     const sms = buildSmsText(diwali, 'Aarav');
     expect(sms).toContain('Aarav');
     expect(sms).toContain('Diwali');
-    expect(sms).toContain('rbstudiosmusic.site');
+    expect(sms).toContain('rbstudiosmusic.us.ci');
     expect(sms).toContain('Royal Banjara Studio');
     expect(sms.length).toBeLessThanOrEqual(300);
   });

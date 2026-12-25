@@ -255,7 +255,7 @@ export default function AdminTracks({ tracks, onApprove, onReject, onDelete, onV
         
         // Three-column footer
         doc.text('Royal Banjara Studios', margin, pageHeight - 20);
-        doc.text('rbstudiosmusic.site', margin, pageHeight - 12);
+        doc.text('www.rbstudiosmusic.us.ci', margin, pageHeight - 12);
         
         doc.text('Generated: ' + new Date().toLocaleString(), pageWidth / 2, pageHeight - 20, { align: 'center' });
         doc.text('Official Record', pageWidth / 2, pageHeight - 12, { align: 'center' });
