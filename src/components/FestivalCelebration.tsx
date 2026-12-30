@@ -12,7 +12,7 @@ export default function FestivalCelebration() {
   const isNewYear = theme.key.includes("newyear") || (!f.name && new Date() < new Date("2027-01-08"));
 
   useEffect(() => {
-    if (!active) return;
+    if (!active || document.hidden) return;
     if (window.matchMedia?.("(prefers-reduced-motion: reduce)").matches) return;
     const cv = ref.current;
     const ctx = cv?.getContext("2d");
@@ -30,7 +30,7 @@ export default function FestivalCelebration() {
     const conf: C[] = [];
     const burst = (x: number, y: number) => {
       const c = cols[Math.floor(Math.random() * cols.length)];
-      const n = isNewYear ? 110 : 60; const c2 = cols[Math.floor(Math.random() * cols.length)]; const ring = Math.random() < 0.4;
+      const n = isNewYear ? 45 : 30; const c2 = cols[Math.floor(Math.random() * cols.length)]; const ring = Math.random() < 0.4;
       for (let i = 0; i < n; i++) {
         const a = (Math.PI * 2 * i) / n, s = ring ? 4.2 : 1.5 + Math.random() * 5;
         parts.push({ x, y, vx: Math.cos(a) * s, vy: Math.sin(a) * s, life: 0, max: 70 + Math.random() * 40, c: i % 3 === 0 ? c2 : c, r: 1.5 + Math.random() * 2 });
@@ -38,26 +38,26 @@ export default function FestivalCelebration() {
     };
     const loop = (t: number) => {
       raf = requestAnimationFrame(loop);
-      if (t - last < 33) return;
+      if (t - last < 40) return;
       last = t;
       ctx.clearRect(0, 0, w, h);
       if (t > nextBurst) {
-        nextBurst = t + (isNewYear ? 450 : 1800) + Math.random() * 900;
+        nextBurst = t + (isNewYear ? 1100 : 2200) + Math.random() * 900;
         rockets.push({ x: w * (0.1 + Math.random() * 0.8), y: h, vy: -(9 + Math.random() * 4), ty: h * (0.12 + Math.random() * 0.3), c: theme.accent });
       }
-      if (conf.length < (isNewYear ? 60 : 35)) {
+      if (conf.length < (isNewYear ? 25 : 15)) {
         conf.push({ x: Math.random() * w, y: -10, vy: 1 + Math.random() * 2, vx: Math.random() * 2 - 1, rot: Math.random() * 6, c: cols[Math.floor(Math.random() * cols.length)], s: 5 + Math.random() * 5 });
       }
       for (let i = rockets.length - 1; i >= 0; i--) {
         const r = rockets[i]; r.y += r.vy;
-        ctx.globalCompositeOperation = "lighter"; const g = ctx.createLinearGradient(r.x, r.y, r.x, r.y + 40); g.addColorStop(0, "#fff"); g.addColorStop(1, "transparent"); ctx.fillStyle = g; ctx.fillRect(r.x - 1, r.y, 3, 40);
+        ctx.globalCompositeOperation = "lighter"; const g = ctx.createLinearGradient(r.x, r.y, r.x, r.y + 40); g.addColorStop(0, "#fff"); g.addColorStop(1, "transparent"); ctx.fillStyle = g; ctx.fillRect(r.x - 1, r.y, 3, 40); if (rockets.length > 4) rockets.shift();
         if (r.y <= r.ty) { burst(r.x, r.y); rockets.splice(i, 1); }
       }
       for (let i = parts.length - 1; i >= 0; i--) {
         const p = parts[i]; p.x += p.vx; p.y += p.vy; p.vy += 0.05; p.vx *= 0.985; p.life++;
         if (p.life > p.max) { parts.splice(i, 1); continue; }
         ctx.globalCompositeOperation = "lighter"; ctx.globalAlpha = (1 - p.life / p.max) * (Math.random() < 0.15 ? 1 : 0.85); ctx.fillStyle = p.c;
-        ctx.shadowColor = p.c; ctx.shadowBlur = 14;
+        
         ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, 6.3); ctx.fill();
       }
       ctx.shadowBlur = 0; ctx.globalCompositeOperation = "source-over";
@@ -84,7 +84,7 @@ export default function FestivalCelebration() {
       {isNewYear && !hide && (
         <div className="pointer-events-none fixed bottom-3 right-3 z-[61] flex max-w-[260px] justify-end">
           <button onClick={() => setHide(true)} aria-label="Band karein" className="pointer-events-auto absolute -right-1 -top-1 z-10 h-6 w-6 rounded-full bg-black/80 text-xs text-white">✕</button>
-          <div className="relative overflow-hidden rounded-2xl border px-3 py-2 text-center backdrop-blur-xl origin-bottom-right animate-pulse"
+          <div className="relative overflow-hidden rounded-2xl border px-3 py-2 text-center origin-bottom-right"
             style={{ borderColor: theme.accent, background: "linear-gradient(135deg, rgba(15,10,45,.85), rgba(88,28,135,.8))", boxShadow: `0 0 40px ${theme.glow}, inset 0 0 20px rgba(255,255,255,.08)` }}>
             <div className="text-[10px] font-semibold uppercase tracking-[0.4em] text-white/70">✦ Royal Banjara Studio ✦</div>
             <div className="text-2xl font-black tracking-wider sm:text-4xl"
