@@ -81,11 +81,16 @@ export default function FestivalCelebration() {
         style={{ boxShadow: `inset 0 0 90px 10px ${theme.glow}` }} />
       <canvas ref={ref} aria-hidden className="pointer-events-none fixed inset-0 z-[56]" />
       {isNewYear && (
-        <div aria-hidden className="pointer-events-none fixed inset-x-0 top-3 z-[61] flex justify-center">
-          <span className="rounded-full border px-4 py-1 text-xs font-bold tracking-widest backdrop-blur"
-            style={{ borderColor: theme.accent, color: theme.accent, background: "rgba(10,5,30,.55)", boxShadow: `0 0 20px ${theme.glow}` }}>
-            🎆 HAPPY NEW YEAR 2027 🎆
-          </span>
+        <div aria-hidden className="pointer-events-none fixed inset-x-0 bottom-5 z-[61] flex justify-center px-3">
+          <div className="relative overflow-hidden rounded-2xl border px-6 py-3 text-center backdrop-blur-xl"
+            style={{ borderColor: theme.accent, background: "linear-gradient(135deg, rgba(15,10,45,.85), rgba(88,28,135,.8))", boxShadow: `0 0 40px ${theme.glow}, inset 0 0 20px rgba(255,255,255,.08)` }}>
+            <div className="text-[10px] font-semibold uppercase tracking-[0.4em] text-white/70">✦ Royal Banjara Studio ✦</div>
+            <div className="text-xl font-black tracking-wider sm:text-3xl"
+              style={{ background: `linear-gradient(90deg, #fde047, #fff, #f472b6, #fde047)`, WebkitBackgroundClip: "text", color: "transparent" }}>
+              🎆 Happy New Year 2027 🎆
+            </div>
+            <div className="text-[11px] text-white/80">Aapko aur aapke music ko naye saal ki dher saari shubhkamnayein 🎶</div>
+          </div>
         </div>
       )}
     </>
