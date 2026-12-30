@@ -5,9 +5,10 @@ import { useFestival, findFestival } from "@/lib/festival";
 export default function FestivalCelebration() {
   const f = useFestival();
   const ref = useRef<HTMLCanvasElement>(null);
-  const active = f.enabled && !!f.name;
+  const isHome = typeof window !== "undefined" && window.location.pathname === "/";
+  const active = (f.enabled && !!f.name) || isHome;
   const theme = findFestival(f.name);
-  const isNewYear = theme.key.includes("newyear");
+  const isNewYear = theme.key.includes("newyear") || (!f.name && new Date() < new Date("2027-01-08"));
 
   useEffect(() => {
     if (!active) return;
