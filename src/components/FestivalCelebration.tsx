@@ -1,0 +1,92 @@
+import { useEffect, useRef } from "react";
+import { useFestival, findFestival } from "@/lib/festival";
+
+/** Festival ke din poori website par fatake, chamak aur gira hua confetti */
+export default function FestivalCelebration() {
+  const f = useFestival();
+  const ref = useRef<HTMLCanvasElement>(null);
+  const active = f.enabled && !!f.name;
+  const theme = findFestival(f.name);
+  const isNewYear = theme.key.includes("newyear");
+
+  useEffect(() => {
+    if (!active) return;
+    if (window.matchMedia?.("(prefers-reduced-motion: reduce)").matches) return;
+    const cv = ref.current;
+    const ctx = cv?.getContext("2d");
+    if (!cv || !ctx) return;
+    let w = 0, h = 0, raf = 0, last = 0, nextBurst = 0;
+    const resize = () => { w = cv.width = window.innerWidth; h = cv.height = window.innerHeight; };
+    resize();
+    window.addEventListener("resize", resize);
+    const cols = [...theme.colors, theme.accent, "#ffffff", "#fde047", "#f472b6"];
+    type P = { x: number; y: number; vx: number; vy: number; life: number; max: number; c: string; r: number };
+    const parts: P[] = [];
+    type R = { x: number; y: number; vy: number; ty: number; c: string };
+    const rockets: R[] = [];
+    type C = { x: number; y: number; vy: number; vx: number; rot: number; c: string; s: number };
+    const conf: C[] = [];
+    const burst = (x: number, y: number) => {
+      const c = cols[Math.floor(Math.random() * cols.length)];
+      const n = isNewYear ? 70 : 45;
+      for (let i = 0; i < n; i++) {
+        const a = (Math.PI * 2 * i) / n, s = 1.5 + Math.random() * 3.5;
+        parts.push({ x, y, vx: Math.cos(a) * s, vy: Math.sin(a) * s, life: 0, max: 60 + Math.random() * 30, c, r: 1.5 + Math.random() * 1.5 });
+      }
+    };
+    const loop = (t: number) => {
+      raf = requestAnimationFrame(loop);
+      if (t - last < 33) return;
+      last = t;
+      ctx.clearRect(0, 0, w, h);
+      if (t > nextBurst) {
+        nextBurst = t + (isNewYear ? 600 : 1800) + Math.random() * 1200;
+        rockets.push({ x: w * (0.1 + Math.random() * 0.8), y: h, vy: -(9 + Math.random() * 4), ty: h * (0.12 + Math.random() * 0.3), c: theme.accent });
+      }
+      if (conf.length < (isNewYear ? 60 : 35)) {
+        conf.push({ x: Math.random() * w, y: -10, vy: 1 + Math.random() * 2, vx: Math.random() * 2 - 1, rot: Math.random() * 6, c: cols[Math.floor(Math.random() * cols.length)], s: 5 + Math.random() * 5 });
+      }
+      for (let i = rockets.length - 1; i >= 0; i--) {
+        const r = rockets[i]; r.y += r.vy;
+        ctx.fillStyle = r.c; ctx.fillRect(r.x, r.y, 2, 8);
+        if (r.y <= r.ty) { burst(r.x, r.y); rockets.splice(i, 1); }
+      }
+      for (let i = parts.length - 1; i >= 0; i--) {
+        const p = parts[i]; p.x += p.vx; p.y += p.vy; p.vy += 0.05; p.vx *= 0.985; p.life++;
+        if (p.life > p.max) { parts.splice(i, 1); continue; }
+        ctx.globalAlpha = 1 - p.life / p.max; ctx.fillStyle = p.c;
+        ctx.shadowColor = p.c; ctx.shadowBlur = 8;
+        ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, 6.3); ctx.fill();
+      }
+      ctx.shadowBlur = 0;
+      for (let i = conf.length - 1; i >= 0; i--) {
+        const c = conf[i]; c.y += c.vy; c.x += c.vx + Math.sin(c.y / 30); c.rot += 0.1;
+        if (c.y > h + 10) { conf.splice(i, 1); continue; }
+        ctx.globalAlpha = 0.85; ctx.fillStyle = c.c;
+        ctx.save(); ctx.translate(c.x, c.y); ctx.rotate(c.rot); ctx.fillRect(-c.s / 2, -c.s / 4, c.s, c.s / 2); ctx.restore();
+      }
+      ctx.globalAlpha = 1;
+    };
+    raf = requestAnimationFrame(loop);
+    return () => { cancelAnimationFrame(raf); window.removeEventListener("resize", resize); };
+  }, [active, theme.key]);
+
+  if (!active) return null;
+  return (
+    <>
+      <div aria-hidden className="pointer-events-none fixed inset-x-0 top-0 z-[60] h-1.5"
+        style={{ background: `linear-gradient(90deg, ${theme.colors[0]}, ${theme.accent}, ${theme.colors[1]}, ${theme.accent}, ${theme.colors[2]})`, boxShadow: `0 0 18px 3px ${theme.glow}` }} />
+      <div aria-hidden className="pointer-events-none fixed inset-0 z-[55]"
+        style={{ boxShadow: `inset 0 0 90px 10px ${theme.glow}` }} />
+      <canvas ref={ref} aria-hidden className="pointer-events-none fixed inset-0 z-[56]" />
+      {isNewYear && (
+        <div aria-hidden className="pointer-events-none fixed inset-x-0 top-3 z-[61] flex justify-center">
+          <span className="rounded-full border px-4 py-1 text-xs font-bold tracking-widest backdrop-blur"
+            style={{ borderColor: theme.accent, color: theme.accent, background: "rgba(10,5,30,.55)", boxShadow: `0 0 20px ${theme.glow}` }}>
+            🎆 HAPPY NEW YEAR 2027 🎆
+          </span>
+        </div>
+      )}
+    </>
+  );
+}

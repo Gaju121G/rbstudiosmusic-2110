@@ -9,6 +9,7 @@ import { ThemeProvider } from "next-themes";
 import { FestivalProvider, FestivalBanner, FestivalAnnouncement } from "@/lib/festival";
 import { LangProvider } from "@/lib/i18n";
 import FestivalMusicDock from "@/components/FestivalMusicDock";
+import FestivalCelebration from "@/components/FestivalCelebration";
 import ProtectedRoute from "./components/ProtectedRoute";
 import PushSubscribe from "@/components/PushSubscribe";
 import DeviceGate from "./components/DeviceGate";
@@ -112,6 +113,7 @@ const App = () => (
         <FestivalBanner />
         <FestivalAnnouncement />
         <FestivalMusicDock />
+        <FestivalCelebration />
         <DeviceGate />
         <PushSubscribe />
         <BrowserRouter>
