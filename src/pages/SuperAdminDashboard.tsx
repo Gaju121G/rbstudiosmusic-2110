@@ -1,5 +1,5 @@
 // @ts-nocheck
-import { useEffect, useState, useCallback } from 'react';
+import { useEffect, useState, useCallback, useRef } from 'react';
 import { useNavigate } from 'react-router-dom';
 import {
   Crown, Rocket, Music2, TrendingUp, PackageCheck, DollarSign, Loader2, RefreshCw,
@@ -542,6 +542,17 @@ const SuperAdminDashboard = () => {
       setPrepMsg('');
     }
   };
+
+  // 🤖 AUTO: panel khulte hi pending songs ka WAV master + square cover khud banta hai aur ASUPX/Sonentra par push hota hai
+  const autoPrepRan = useRef(false);
+  useEffect(() => {
+    if (autoPrepRan.current || prepBusy || !distStatus?.ready) return;
+    if ((distStatus.pending || 0) > 0 || (distStatus.needMaster || 0) > 0 || (distStatus.needSquare || 0) > 0) {
+      autoPrepRan.current = true;
+      prepareAndDeliver();
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [distStatus, prepBusy]);
 
   const sendTestEmail = async () => {
     setTesting(true);
