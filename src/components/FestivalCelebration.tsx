@@ -1,9 +1,10 @@
-import { useEffect, useRef } from "react";
+import { useEffect, useRef, useState } from "react";
 import { useFestival, findFestival } from "@/lib/festival";
 
 /** Festival ke din poori website par fatake, chamak aur gira hua confetti */
 export default function FestivalCelebration() {
   const f = useFestival();
+  const [hide, setHide] = useState(false);
   const ref = useRef<HTMLCanvasElement>(null);
   const isHome = typeof window !== "undefined" && window.location.pathname === "/";
   const active = (f.enabled && !!f.name) || isHome;
@@ -78,11 +79,12 @@ export default function FestivalCelebration() {
       <div aria-hidden className="pointer-events-none fixed inset-x-0 top-0 z-[60] h-1.5"
         style={{ background: `linear-gradient(90deg, ${theme.colors[0]}, ${theme.accent}, ${theme.colors[1]}, ${theme.accent}, ${theme.colors[2]})`, boxShadow: `0 0 18px 3px ${theme.glow}` }} />
       <div aria-hidden className="pointer-events-none fixed inset-0 z-[55]"
-        style={{ boxShadow: `inset 0 0 90px 10px ${theme.glow}` }} />
-      <canvas ref={ref} aria-hidden className="pointer-events-none fixed inset-0 z-[56]" />
-      {isNewYear && (
-        <div aria-hidden className="pointer-events-none fixed inset-x-0 bottom-5 z-[61] flex justify-center px-3">
-          <div className="relative overflow-hidden rounded-2xl border px-6 py-3 text-center backdrop-blur-xl"
+        style={{ boxShadow: `inset 0 0 40px 2px ${theme.glow}` }} />
+      <canvas ref={ref} aria-hidden className="pointer-events-none fixed inset-0 z-[56] opacity-70" />
+      {isNewYear && !hide && (
+        <div className="pointer-events-none fixed bottom-3 right-3 z-[61] flex max-w-[260px] justify-end">
+          <button onClick={() => setHide(true)} aria-label="Band karein" className="pointer-events-auto absolute -right-1 -top-1 z-10 h-6 w-6 rounded-full bg-black/80 text-xs text-white">✕</button>
+          <div className="relative overflow-hidden rounded-2xl border px-3 py-2 text-center backdrop-blur-xl scale-90 origin-bottom-right"
             style={{ borderColor: theme.accent, background: "linear-gradient(135deg, rgba(15,10,45,.85), rgba(88,28,135,.8))", boxShadow: `0 0 40px ${theme.glow}, inset 0 0 20px rgba(255,255,255,.08)` }}>
             <div className="text-[10px] font-semibold uppercase tracking-[0.4em] text-white/70">✦ Royal Banjara Studio ✦</div>
             <div className="text-xl font-black tracking-wider sm:text-3xl"
