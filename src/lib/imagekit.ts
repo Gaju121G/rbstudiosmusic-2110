@@ -1,5 +1,5 @@
 export const IMAGEKIT_ENDPOINT = "https://ik.imagekit.io/nmqr69boi";
-const SITE = "https://rbstudiosmusic.kliv.site";
+const SITE = "https://rbstudiosmusic.us.ci";
 
 /** Chhota, compressed thumbnail URL (ImageKit web proxy ke through). */
 export function thumb(url: string | null | undefined, size = 400): string {

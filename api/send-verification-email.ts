@@ -25,7 +25,7 @@ export default async function(req: Request): Promise<Response> {
     );
 
     // Build verification portal link
-    const verificationLink = 'https://rbstudiosmusic.kliv.site/verify-artist';
+    const verificationLink = 'https://rbstudiosmusic.us.ci/verify-artist';
 
     // Send email using template
     const result = await platform.sendEmail({

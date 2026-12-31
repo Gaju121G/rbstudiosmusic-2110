@@ -18,7 +18,7 @@ const invoices = [
     kind: 'oac',
     item: 'Royal Banjara Official',
     amount: 600,
-    pdfUrl: 'https://rbstudiosmusic.kliv.site/content/invoices/INV-260910-1234.pdf',
+    pdfUrl: 'https://rbstudiosmusic.us.ci/content/invoices/INV-260910-1234.pdf',
     emailStatus: 'sent',
     waStatus: 'sent',
     tgStatus: 'sent',
@@ -31,7 +31,7 @@ const invoices = [
     kind: 'song',
     item: 'Banjara Beat',
     amount: 0,
-    pdfUrl: 'https://rbstudiosmusic.kliv.site/content/invoices/INV-260909-4321.pdf',
+    pdfUrl: 'https://rbstudiosmusic.us.ci/content/invoices/INV-260909-4321.pdf',
     emailStatus: 'sent',
     waStatus: 'sent',
     tgStatus: '',
@@ -64,7 +64,7 @@ describe('MyInvoicesCard', () => {
     await waitFor(() => expect(screen.getByTestId('invoice-pdf-0')).toBeVisible());
     expect(screen.getByTestId('invoice-pdf-0')).toHaveAttribute(
       'href',
-      'https://rbstudiosmusic.kliv.site/content/invoices/INV-260910-1234.pdf'
+      'https://rbstudiosmusic.us.ci/content/invoices/INV-260910-1234.pdf'
     );
     expect(screen.getByTestId('invoice-pdf-1')).toBeVisible();
   });

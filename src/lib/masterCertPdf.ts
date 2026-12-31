@@ -39,7 +39,7 @@ export async function downloadMasterCertificate(m: any, holder?: string) {
   const terms = d.splitTextToSize('DECLARATION: The owner declares under penalty of law that the master recording above is original, that they are its sole/lawful rights holder to the stated share, and that the agreement uploaded with this certificate is genuine. Distributors and platforms are requested to distribute, monetise or license this recording only with the written authorisation of the owner. Any unauthorised distribution will be notified as a copyright infringement (DMCA / Copyright Act, 1957 notice) to the distributor and the platforms. This certificate is a record of the owner\'s declaration; verification status shows whether Royal Banjara Studio has reviewed the supporting agreement.', W - 48);
   d.text(terms, 24, y + 4);
   try {
-    const qr = await QRCode.toDataURL(`https://rbstudiosmusic.kliv.site|${certNo}|${m.song_title}|${m.owner_name}|${m.status}`, { margin: 1, width: 200 });
+    const qr = await QRCode.toDataURL(`https://rbstudiosmusic.us.ci|${certNo}|${m.song_title}|${m.owner_name}|${m.status}`, { margin: 1, width: 200 });
     d.setFillColor(255, 255, 255); d.rect(W - 54, H - 58, 34, 34, 'F'); d.addImage(qr, 'PNG', W - 53, H - 57, 32, 32);
   } catch { /* qr optional */ }
   d.setTextColor(251, 191, 36); d.setFont('helvetica', 'bold'); d.setFontSize(10);

@@ -46,7 +46,7 @@ export default function CertificateWithQR({ data, isOpen, onClose }: Certificate
   }, [data.certificateId]);
 
   const generateQRCode = async () => {
-    const verificationUrl = data.verificationUrl || `https://rbstudiosmusic.kliv.site/verify/${data.certificateId}`;
+    const verificationUrl = data.verificationUrl || `https://rbstudiosmusic.us.ci/verify/${data.certificateId}`;
     
     try {
       // Generate QR code
@@ -297,7 +297,7 @@ export default function CertificateWithQR({ data, isOpen, onClose }: Certificate
     const shareData = {
       title: 'My Royal Banjara Studio Certificate',
       text: `I'm officially registered with Royal Banjara Studio as a verified ${data.accountType}!`,
-      url: data.verificationUrl || `https://rbstudiosmusic.kliv.site/verify/${data.certificateId}`
+      url: data.verificationUrl || `https://rbstudiosmusic.us.ci/verify/${data.certificateId}`
     };
     
     if (navigator.share) {

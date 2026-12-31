@@ -18,7 +18,7 @@ export const FESTIVAL_SEED = SEED as FestivalSeedRow[];
 
 export const COMPANY = 'Royal Banjara Studio Music Distribution Company';
 export const SITE = 'www.rbstudiosmusic.us.ci';
-export const LOGO_URL = 'https://rbstudiosmusic.kliv.site/content/brand/rb-logo-email.png';
+export const LOGO_URL = 'https://rbstudiosmusic.us.ci/content/brand/rb-logo-email.png';
 
 /** IST me aaj ki date (server/client kahin bhi chale, India time se chalega) */
 export function istToday(): { y: number; m: number; d: number; key: string } {
@@ -136,7 +136,7 @@ export function buildEmailHtml(f: FestivalSeedRow, name: string, logoUrl = LOGO_
         <p style="color:rgba(239,234,247,0.75);font-size:13px;line-height:1.7;margin:14px 0 0">Aapke aur aapke sangeet ke liye hamesha saath — ${f.n} ki yeh shubhkamnayein poori RB Studios family ki taraf se. 🎵</p>
       </div>
       <div style="text-align:center;padding:16px 26px 22px">
-        <a href="https://rbstudiosmusic.kliv.site" style="display:inline-block;background:linear-gradient(135deg,#d4af37,#f7dd85 50%,#d4af37);color:#241033;font-weight:900;font-size:14px;padding:13px 34px;border-radius:999px;text-decoration:none">${f.e} STUDIO DASHBOARD KHOLEIN</a>
+        <a href="https://rbstudiosmusic.us.ci" style="display:inline-block;background:linear-gradient(135deg,#d4af37,#f7dd85 50%,#d4af37);color:#241033;font-weight:900;font-size:14px;padding:13px 34px;border-radius:999px;text-decoration:none">${f.e} STUDIO DASHBOARD KHOLEIN</a>
       </div>
       <div style="padding:16px 26px 22px;background:rgba(7,3,16,0.72);border-top:1px solid rgba(255,255,255,0.16);text-align:center">
         <div style="color:#d4af37;font-size:12px;letter-spacing:6px;margin-bottom:8px">✦ ✦ ✦</div>

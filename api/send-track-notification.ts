@@ -41,7 +41,7 @@ Thank you for choosing Royal Banjara Studio! 🎉
 — 
 Royal Banjara Studio Team
 rbstudiosmusic@proton.me
-https://rbstudiosmusic.kliv.site
+https://rbstudiosmusic.us.ci
       `;
     } else if (type === 'track_approved') {
       subject = `✅ Track Approved! Your track "${trackTitle}" is now LIVE`;
@@ -64,14 +64,14 @@ Approved: ${new Date().toLocaleDateString('en-IN', { day: 'numeric', month: 'lon
 • Royalties will be calculated monthly
 
 📊 DASHBOARD
-https://rbstudiosmusic.kliv.site/dashboard/releases
+https://rbstudiosmusic.us.ci/dashboard/releases
 
 Thank you for your amazing music! 🎶
 
 — 
 Royal Banjara Studio Team
 rbstudiosmusic@proton.me
-https://rbstudiosmusic.kliv.site
+https://rbstudiosmusic.us.ci
       `;
     } else if (type === 'track_rejected') {
       subject = `❌ Track Review Update - "${trackTitle}"`;
@@ -100,14 +100,14 @@ You can resubmit after making the necessary corrections:
 4. Submit through your dashboard
 
 📋 GUIDELINES
-https://rbstudiosmusic.kliv.site/dashboard/song-uploading-guidelines
+https://rbstudiosmusic.us.ci/dashboard/song-uploading-guidelines
 
 Don't give up - we'd love to feature your music! 💪
 
 — 
 Royal Banjara Studio Team
 rbstudiosmusic@proton.me
-https://rbstudiosmusic.kliv.site
+https://rbstudiosmusic.us.ci
       `;
     }
 

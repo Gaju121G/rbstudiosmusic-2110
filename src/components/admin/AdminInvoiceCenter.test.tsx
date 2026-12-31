@@ -18,7 +18,7 @@ const invoices = [
     kind: 'takedown',
     item: 'Purana Gaana',
     amount: 200,
-    pdfUrl: 'https://rbstudiosmusic.kliv.site/content/invoices/INV-261009-1111.pdf',
+    pdfUrl: 'https://rbstudiosmusic.us.ci/content/invoices/INV-261009-1111.pdf',
     emailStatus: 'sent',
     waStatus: 'sent',
     tgStatus: 'sent',
