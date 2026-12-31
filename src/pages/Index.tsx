@@ -58,10 +58,10 @@ function RealStatsStrip() {
       ]
     : [];
   return (
-    <section data-testid="home-real-stats" className="relative py-12 px-3">
+    <section data-testid="home-real-stats" className="relative py-14 px-3">
       <div className="max-w-6xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-3 sm:gap-5">
         {items.map((s, i) => (
-          <div key={i} className="glass-morphism rounded-2xl border border-white/10 p-4 sm:p-6 text-center hover:border-purple-400/40 hover:scale-[1.03] transition-all">
+          <div key={i} className="rounded-2xl border border-amber-300/20 bg-gradient-to-br from-[#1a1033] to-[#2a1250] shadow-lg shadow-purple-900/40 p-4 sm:p-6 text-center hover:border-amber-300/60 hover:-translate-y-1 transition-all">
             <s.icon className={`w-7 h-7 mx-auto mb-2 text-transparent bg-gradient-to-r ${s.color} bg-clip-text`} />
             <p className={`text-2xl sm:text-4xl font-black bg-gradient-to-r ${s.color} bg-clip-text text-transparent`}>{s.value}</p>
             <p className="text-gray-400 text-xs sm:text-sm mt-1">{s.label}</p>
