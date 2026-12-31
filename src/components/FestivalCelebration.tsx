@@ -7,7 +7,7 @@ export default function FestivalCelebration() {
   const [hide, setHide] = useState(false);
   const ref = useRef<HTMLCanvasElement>(null);
   const isHome = typeof window !== "undefined" && window.location.pathname === "/";
-  const active = (f.enabled && !!f.name) || isHome;
+  const active = isHome;
   const theme = findFestival(f.name);
   const isNewYear = theme.key.includes("newyear") || (!f.name && new Date() < new Date("2027-01-08"));
 
