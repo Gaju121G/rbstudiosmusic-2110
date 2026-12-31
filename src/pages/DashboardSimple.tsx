@@ -8,8 +8,7 @@ import DashboardLayout from '@/components/layout/DashboardLayout';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Badge } from '@/components/ui/badge';
-import { Dialog, DialogContent, DialogHeader, DialogTitle, DialogFooter, DialogDescription } from '@/components/ui/dialog';
-import { Music, Users, TrendingUp, Upload, Mic2, AlertCircle, XCircle, Clock, CheckCircle, Bell, Zap, Award, Play, Pause, Headphones, Shield, Wallet, BarChart3, Crown, Sparkles, Heart, Share2, Calendar, Megaphone, Flame, Youtube, ShieldAlert, AlertTriangle, FileText, BadgeIndianRupee, Trophy, FileDown, FileSpreadsheet, CalendarClock } from 'lucide-react';
+import { Music, Users, TrendingUp, Upload, Mic2, XCircle, Clock, CheckCircle, Zap, Award, Play, Pause, Headphones, Shield, Wallet, BarChart3, Crown, Sparkles, Heart, Share2, Calendar, Megaphone, Flame, Youtube, ShieldAlert, AlertTriangle, FileText, BadgeIndianRupee, Trophy, FileDown, FileSpreadsheet, CalendarClock } from 'lucide-react';
 import { AreaChart, Area, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer } from 'recharts';
 import { useToast } from '@/hooks/use-toast';
 import db from '@/lib/shared/kliv-database.js';
@@ -439,7 +438,7 @@ const DashboardSimple = () => {
           <span className="rbm-beam pointer-events-none absolute top-0 left-0 h-full w-20 bg-gradient-to-r from-transparent via-white/15 to-transparent" aria-hidden />
           <div className="flex flex-col lg:flex-row justify-between items-start lg:items-center gap-6 relative">
             <div className="flex items-start gap-4">
-              <div className="w-16 h-16 rounded-2xl bg-white/20 backdrop-blur-sm flex items-center justify-center shadow-[0_12px_30px_-6px_rgba(0,0,0,.6)] overflow-hidden ring-2 ring-white/60 shrink-0 rbm-stat-icon">
+              <div className="w-16 h-16 rounded-2xl bg-[#352a5e] flex items-center justify-center shadow-[0_12px_30px_-6px_rgba(0,0,0,.6)] overflow-hidden ring-2 ring-white/60 shrink-0 rbm-stat-icon">
                 <img src="/content/brand/rb-logo.png" alt="Royal Banjara Studio" className="w-full h-full object-cover" />
                 <Mic2 className="w-8 h-8 text-white hidden" />
               </div>
@@ -455,19 +454,19 @@ const DashboardSimple = () => {
                 </h1>
                 <p className="text-white/90 text-sm">Let's make some music! 🎵</p>
                 <div className="flex flex-wrap gap-2 mt-3">
-                  <span className="text-xs bg-white/15 border border-white/30 text-white px-3 py-1 rounded-full backdrop-blur-md shadow-sm">
+                  <span className="text-xs bg-[#2d2353] border border-white/30 text-white px-3 py-1 rounded-full shadow-sm">
                     🎵 {stats.totalTracks} releases
                   </span>
-                  <span className="text-xs bg-white/15 border border-white/30 text-white px-3 py-1 rounded-full backdrop-blur-md shadow-sm">
+                  <span className="text-xs bg-[#2d2353] border border-white/30 text-white px-3 py-1 rounded-full shadow-sm">
                     ✅ {stats.liveTracks} live
                   </span>
-                  <span className="text-xs bg-white/15 border border-white/30 text-white px-3 py-1 rounded-full backdrop-blur-md shadow-sm">
+                  <span className="text-xs bg-[#2d2353] border border-white/30 text-white px-3 py-1 rounded-full shadow-sm">
                     ⏳ {stats.pendingTracks} pending
                   </span>
-                  <span className="text-xs bg-yellow-400/25 border border-yellow-300/40 text-white px-3 py-1 rounded-full backdrop-blur-sm">
+                  <span className="text-xs bg-yellow-400/25 border border-yellow-300/40 text-white px-3 py-1 rounded-full">
                     🎧 {stats.totalStreams.toLocaleString('en-IN')} streams
                   </span>
-                  <span className="text-xs bg-white/15 border border-white/30 text-white px-3 py-1 rounded-full backdrop-blur-md shadow-sm">
+                  <span className="text-xs bg-[#2d2353] border border-white/30 text-white px-3 py-1 rounded-full shadow-sm">
                     👥 {stats.monthlyListeners.toLocaleString('en-IN')} listeners
                   </span>
                   <span className="inline-flex items-center gap-1 text-xs bg-green-500/30 border border-green-400/40 text-white px-3 py-1 rounded-full">
@@ -634,7 +633,7 @@ const DashboardSimple = () => {
             <div className="space-y-2">
               {studioUpdates.map((u) => (
                 <a key={u._row_id} href={u.link || '#'} target={u.link ? '_blank' : undefined} rel="noreferrer"
-                  className="flex items-center gap-2.5 p-2.5 rounded-xl bg-white/5 hover:bg-white/10 border border-transparent hover:border-cyan-400/30 transition group">
+                  className="flex items-center gap-2.5 p-2.5 rounded-xl bg-[#1b1533] hover:bg-[#261d47] border border-transparent hover:border-cyan-400/30 transition group">
                   {u.pinned ? <span className="text-sm">📌</span> : <span className="text-sm">📰</span>}
                   <div className="flex-1 min-w-0">
                     <p className="text-sm text-gray-200 truncate group-hover:text-cyan-300 transition">{u.title}</p>
@@ -675,7 +674,7 @@ const DashboardSimple = () => {
                   data-testid="rev-song-select"
                   value={revSongFilter}
                   onChange={(e) => setRevSongFilter(e.target.value)}
-                  className="h-9 rounded-lg bg-white/5 border border-white/10 text-white text-xs px-2.5 max-w-[190px]"
+                  className="h-9 rounded-lg bg-[#1b1533] border border-white/10 text-white text-xs px-2.5 max-w-[190px]"
                   aria-label="Song chunein report ke liye"
                 >
                   <option value="all">🎵 Saare songs (all reports)</option>
@@ -730,7 +729,7 @@ const DashboardSimple = () => {
                   {revSum.platforms.slice(0, 4).map((pl) => (
                     <div key={pl.p} className="flex items-center gap-2">
                       <span className="text-xs text-gray-300 w-28 truncate">{pl.p}</span>
-                      <div className="flex-1 h-2 rounded-full bg-white/5 overflow-hidden">
+                      <div className="flex-1 h-2 rounded-full bg-[#1b1533] overflow-hidden">
                         <div className="h-full rounded-full bg-gradient-to-r from-purple-400 to-pink-400" style={{ width: Math.max(6, revSum.mine ? (pl.mine / revSum.mine) * 100 : 0) + '%' }} />
                       </div>
                       <span className="text-xs text-green-300 w-20 text-right">₹{pl.mine.toLocaleString('en-IN', { maximumFractionDigits: 0 })}</span>
@@ -771,7 +770,7 @@ const DashboardSimple = () => {
             {goalEditing ? (
               <div className="flex items-center gap-2">
                 <Input type="number" min="0" value={goalEdit} onChange={(e) => setGoalEdit(e.target.value)}
-                  placeholder="₹ target" className="h-9 w-28 bg-white/5 border-white/10 text-white"
+                  placeholder="₹ target" className="h-9 w-28 bg-[#1b1533] border-white/10 text-white"
                   data-testid="artist-goal-input" />
                 <Button size="sm" onClick={saveGoal} className="h-9 bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-500 hover:to-teal-500" data-testid="artist-goal-save">Save</Button>
               </div>
@@ -795,7 +794,7 @@ const DashboardSimple = () => {
                 </div>
               )}
             </div>
-            <div className="h-3 rounded-full bg-black/30 overflow-hidden border border-white/10" data-testid="artist-goal-bar">
+            <div className="h-3 rounded-full bg-[#120e24] overflow-hidden border border-white/10" data-testid="artist-goal-bar">
               <div className="h-full rounded-full bg-gradient-to-r from-emerald-400 via-teal-400 to-cyan-400 transition-all duration-700" style={{ width: (monthGoal > 0 ? Math.max(2, goalPct) : 0) + '%' }} />
             </div>
             {monthGoal > 0 && (
@@ -908,7 +907,7 @@ const DashboardSimple = () => {
                     const st = String(e.status || 'pending');
                     return (
                       <div key={`${e.kind}-${e.title}-${i}`} className="flex items-center gap-3">
-                        <div className="w-9 h-9 rounded-xl bg-white/5 border border-white/10 flex items-center justify-center text-base shrink-0">{e.icon}</div>
+                        <div className="w-9 h-9 rounded-xl bg-[#1b1533] border border-white/10 flex items-center justify-center text-base shrink-0">{e.icon}</div>
                         <div className="flex-1 min-w-0 border-l-2 border-purple-500/30 pl-3 ml-1">
                           <p className="text-sm text-white font-medium truncate">{e.title}</p>
                           <p className="text-xs text-gray-500">{e.kind} · {when || 'Recently'}</p>
@@ -953,19 +952,19 @@ const DashboardSimple = () => {
                             <span className="text-gray-300 flex items-center gap-1.5">{r.icon}{r.label}</span>
                             <span className="text-white font-semibold">{r.now.toLocaleString('en-IN')}<span className="text-gray-400 text-xs"> / {r.next.toLocaleString('en-IN')}{r.suffix}</span></span>
                           </div>
-                          <div className="h-2.5 rounded-full bg-white/10 overflow-hidden">
+                          <div className="h-2.5 rounded-full bg-[#261d47] overflow-hidden">
                             <div className={`h-full rounded-full bg-gradient-to-r ${r.color} transition-all duration-700`} style={{ width: `${pct}%` }} />
                           </div>
                           <p className="text-[10px] text-gray-500 mt-1">{pct}% complete — {(r.next - r.now).toLocaleString('en-IN')} aur{r.suffix}</p>
                         </div>
                       );
                     })}
-                    <div className={`rounded-xl p-3 border ${payoutOk ? 'bg-emerald-500/15 border-emerald-500/40' : 'bg-white/5 border-white/10'}`}>
+                    <div className={`rounded-xl p-3 border ${payoutOk ? 'bg-emerald-500/15 border-emerald-500/40' : 'bg-[#1b1533] border-white/10'}`}>
                       <div className="flex items-center justify-between mb-1.5 text-sm">
                         <span className="text-gray-300 flex items-center gap-1.5"><BadgeIndianRupee className="w-4 h-4 text-emerald-300" /> Payout Unlock (₹500)</span>
                         <span className="text-white font-semibold">₹{((wallet?.availablePaise ?? 0) / 100).toFixed(0)}<span className="text-gray-400 text-xs"> / ₹500</span></span>
                       </div>
-                      <div className="h-2.5 rounded-full bg-white/10 overflow-hidden">
+                      <div className="h-2.5 rounded-full bg-[#261d47] overflow-hidden">
                         <div className={`h-full rounded-full bg-gradient-to-r ${payoutOk ? 'from-emerald-400 to-green-300' : 'from-emerald-500 to-teal-400'} transition-all duration-700`} style={{ width: `${payoutPct}%` }} />
                       </div>
                       <p className="text-[10px] mt-1 text-gray-500">{payoutOk ? '✅ Withdraw ready! Royalties page se payout lo' : 'Balance ₹500 hone par withdraw unlock ho jayega'}</p>
@@ -1014,7 +1013,7 @@ const DashboardSimple = () => {
                 </div>
                 <div className="grid sm:grid-cols-2 gap-2">
                   {checks.map((c) => (
-                    <Link key={c.label} to={c.link} className={`flex items-center gap-2.5 rounded-xl p-2.5 border transition-all hover:scale-[1.02] ${c.ok ? 'bg-emerald-500/10 border-emerald-500/30' : 'bg-white/5 border-white/10 hover:border-emerald-400/30'}`}>
+                    <Link key={c.label} to={c.link} className={`flex items-center gap-2.5 rounded-xl p-2.5 border transition-all hover:scale-[1.02] ${c.ok ? 'bg-emerald-500/10 border-emerald-500/30' : 'bg-[#1b1533] border-white/10 hover:border-emerald-400/30'}`}>
                       <span className="text-base">{c.icon}</span>
                       <span className={`flex-1 text-xs ${c.ok ? 'text-emerald-300 line-through decoration-emerald-400/50' : 'text-gray-300'}`}>{c.label}</span>
                       {c.ok ? <CheckCircle className="w-4 h-4 text-emerald-400 shrink-0" /> : <span className="text-[10px] text-emerald-300 font-bold shrink-0">DO →</span>}
@@ -1074,11 +1073,11 @@ const DashboardSimple = () => {
             <div className="mt-4 space-y-2">
               <p className="text-xs text-gray-400 uppercase tracking-wide">My Recent Requests</p>
               {recentRequests.map((r) => (
-                <Link key={r.kind + '-' + r.title + '-' + r.at} to={r.link} className="flex items-center justify-between gap-3 p-2.5 rounded-lg bg-white/5 hover:bg-white/10 transition-all">
+                <Link key={r.kind + '-' + r.title + '-' + r.at} to={r.link} className="flex items-center justify-between gap-3 p-2.5 rounded-lg bg-[#1b1533] hover:bg-[#261d47] transition-all">
                   <div className="flex items-center gap-2 min-w-0">
                     <span>{r.icon}</span>
                     <span className="text-sm text-white truncate">{r.title}</span>
-                    <Badge className="bg-white/10 text-gray-300 text-[9px] border-white/10">{r.kind}</Badge>
+                    <Badge className="bg-[#261d47] text-gray-300 text-[9px] border-white/10">{r.kind}</Badge>
                   </div>
                   <div className="flex items-center gap-1.5 flex-shrink-0">
                     <span className={`text-[10px] px-2 py-0.5 rounded-full border ${r.paid ? 'bg-emerald-500/20 text-emerald-400 border-emerald-500/30' : 'bg-amber-500/20 text-amber-400 border-amber-500/30'}`}>
@@ -1170,12 +1169,12 @@ const DashboardSimple = () => {
           ) : (
             <div className="space-y-2">
               {topTracks.map((track, i) => (
-                <div key={track._row_id} className="flex items-center gap-4 p-3 rounded-xl bg-white/5 hover:bg-white/10 transition-all">
+                <div key={track._row_id} className="flex items-center gap-4 p-3 rounded-xl bg-[#1b1533] hover:bg-[#261d47] transition-all">
                   <div className={`w-8 h-8 rounded-lg flex items-center justify-center font-bold text-sm flex-shrink-0 ${
                     i === 0 ? 'bg-gradient-to-br from-yellow-400 to-amber-500 text-white' :
                     i === 1 ? 'bg-gradient-to-br from-gray-300 to-gray-400 text-gray-900' :
                     i === 2 ? 'bg-gradient-to-br from-orange-400 to-orange-600 text-white' :
-                    'bg-white/10 text-gray-300'
+                    'bg-[#261d47] text-gray-300'
                   }`}>{i + 1}</div>
                   <div className="w-12 h-12 rounded-lg overflow-hidden bg-purple-500/20 flex-shrink-0">
                     {track.cover_art ? (
@@ -1224,7 +1223,7 @@ const DashboardSimple = () => {
                   <span className="text-gray-500">·</span>
                   <span className="text-purple-300 font-semibold">{spotlightShare}% total streams</span>
                 </div>
-                <div className="mt-2 h-1.5 rounded-full bg-white/10 overflow-hidden">
+                <div className="mt-2 h-1.5 rounded-full bg-[#261d47] overflow-hidden">
                   <div className="h-full bg-gradient-to-r from-fuchsia-400 to-purple-500" style={{ width: `${Math.min(100, Math.max(3, spotlightShare))}%` }} />
                 </div>
               </div>
@@ -1256,7 +1255,7 @@ const DashboardSimple = () => {
                   key={f}
                   onClick={() => setRelFilter(f)}
                   data-testid={`rel-filter-${f}`}
-                  className={`px-3 py-1 rounded-full text-xs font-semibold border transition-all ${relFilter === f ? 'bg-gradient-to-r from-purple-500 to-pink-500 text-white border-transparent shadow-lg shadow-purple-900/40' : 'bg-white/5 text-gray-400 border-white/10 hover:text-white'}`}
+                  className={`px-3 py-1 rounded-full text-xs font-semibold border transition-all ${relFilter === f ? 'bg-gradient-to-r from-purple-500 to-pink-500 text-white border-transparent shadow-lg shadow-purple-900/40' : 'bg-[#1b1533] text-gray-400 border-white/10 hover:text-white'}`}
                 >
                   {f === 'all' ? 'All' : f === 'live' ? 'Live' : f === 'pending' ? 'Pending' : 'Rejected'} ({relCounts[f] || 0})
                 </button>
@@ -1279,7 +1278,7 @@ const DashboardSimple = () => {
           ) : (
             <div className="space-y-3">
               {filteredTracks.map((track) => (
-                <div key={track._row_id} className="group flex items-center gap-4 p-3 rounded-xl bg-white/5 border border-white/5 hover:border-purple-400/40 hover:bg-white/10 transition-all">
+                <div key={track._row_id} className="group flex items-center gap-4 p-3 rounded-xl bg-[#1b1533] border border-white/5 hover:border-purple-400/40 hover:bg-[#261d47] transition-all">
                   <div className="relative w-14 h-14 rounded-lg overflow-hidden bg-purple-500/20 flex-shrink-0 ring-1 ring-white/10 group-hover:ring-2 group-hover:ring-purple-400/60 transition-all">
                     {track.cover_art ? (
                       <img src={track.cover_art + '?w=100'} alt={track.title} className="w-full h-full object-cover" />
@@ -1345,7 +1344,7 @@ const DashboardSimple = () => {
                     onClick={() => toggleQuickPlay(i)}
                     data-testid={`quick-play-${i}`}
                     className={`flex items-center gap-3 p-3 rounded-xl border text-left transition-all ${
-                      qpIdx === i ? 'bg-fuchsia-500/15 border-fuchsia-400/50' : 'bg-white/5 border-white/10 hover:border-fuchsia-400/30'
+                      qpIdx === i ? 'bg-fuchsia-500/15 border-fuchsia-400/50' : 'bg-[#1b1533] border-white/10 hover:border-fuchsia-400/30'
                     }`}
                   >
                     <span className="w-11 h-11 rounded-lg overflow-hidden bg-fuchsia-500/20 shrink-0 flex items-center justify-center">
