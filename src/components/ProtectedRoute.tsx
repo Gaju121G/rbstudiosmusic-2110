@@ -1,3 +1,4 @@
+import { safeLocal } from '@/lib/safeStorage';
 import { useEffect, useState } from 'react';
 import { Navigate } from 'react-router-dom';
 import auth from '@/lib/shared/kliv-auth.js';
@@ -16,8 +17,8 @@ const ProtectedRoute = ({ children }: { children: React.ReactNode }) => {
       try {
         const user = await auth.getUser();
         // OTP ke bina session? Turant sign-out — dashboard sirf OTP verify ke baad.
-        if (user && localStorage.getItem(OTP_PENDING_KEY) === '1') {
-          localStorage.removeItem(OTP_PENDING_KEY);
+        if (user && safeLocal.getItem(OTP_PENDING_KEY) === '1') {
+          safeLocal.removeItem(OTP_PENDING_KEY);
           try { await auth.signOut(); } catch { /* pehle se signed out */ }
           console.log('ProtectedRoute: OTP pending tha — dashboard band, login par bheja gaya');
           setIsLoggedIn(false);

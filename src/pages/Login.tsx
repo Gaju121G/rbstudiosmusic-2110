@@ -1,3 +1,4 @@
+import { safeLocal, safeSession } from '@/lib/safeStorage';
 import React, { useState, useEffect, useRef } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { Button } from '@/components/ui/button';
@@ -22,29 +23,29 @@ const MAX_ATTEMPTS = 2;
 const BLOCK_DURATION_MS = 5 * 60 * 1000; // 5 minute — block ke baad AUTOMATIC unlock
 
 function getBlockStatus() {
-  const raw = localStorage.getItem(BLOCK_KEY);
+  const raw = safeLocal.getItem(BLOCK_KEY);
   if (!raw) return null;
   const data = JSON.parse(raw);
   const remaining = data.blockedUntil - Date.now();
   if (remaining <= 0) {
-    localStorage.removeItem(BLOCK_KEY);
-    localStorage.removeItem(ATTEMPTS_KEY);
+    safeLocal.removeItem(BLOCK_KEY);
+    safeLocal.removeItem(ATTEMPTS_KEY);
     return null;
   }
   return { remaining };
 }
 
 function getFailedAttempts(): number {
-  return parseInt(localStorage.getItem(ATTEMPTS_KEY) || '0', 10);
+  return parseInt(safeLocal.getItem(ATTEMPTS_KEY) || '0', 10);
 }
 
 // getDeviceInfo ab shared lib se aata hai — security alert aur login block dono wahi use karte hain
 
 function recordFailedAttempt() {
   const attempts = getFailedAttempts() + 1;
-  localStorage.setItem(ATTEMPTS_KEY, String(attempts));
+  safeLocal.setItem(ATTEMPTS_KEY, String(attempts));
   if (attempts >= MAX_ATTEMPTS) {
-    localStorage.setItem(BLOCK_KEY, JSON.stringify({
+    safeLocal.setItem(BLOCK_KEY, JSON.stringify({
       blockedUntil: Date.now() + BLOCK_DURATION_MS,
       attempts,
       deviceInfo: getDeviceInfo(),
@@ -108,11 +109,11 @@ const Login = () => {
     if (resumedRef.current) return;
     resumedRef.current = true;
     const resume = async () => {
-      if (localStorage.getItem(OTP_PENDING_KEY) !== '1') return;
+      if (safeLocal.getItem(OTP_PENDING_KEY) !== '1') return;
       try {
         const user = await auth.getUser();
         if (!user) {
-          localStorage.removeItem(OTP_PENDING_KEY);
+          safeLocal.removeItem(OTP_PENDING_KEY);
           return;
         }
         const profiles = await db.query('user_profiles', { user_id: `eq.${user.userUuid}` });
@@ -124,7 +125,7 @@ const Login = () => {
         setResumed(true);
         setStage('otp');
       } catch {
-        localStorage.removeItem(OTP_PENDING_KEY);
+        safeLocal.removeItem(OTP_PENDING_KEY);
       }
     };
     resume();
@@ -184,7 +185,7 @@ const Login = () => {
 
   const backToForm = async () => {
     try { await auth.signOut(); } catch { /* pehle se signed out */ }
-    localStorage.removeItem(OTP_PENDING_KEY);
+    safeLocal.removeItem(OTP_PENDING_KEY);
     setResumed(false);
     setStage('form');
     setPending(null);
@@ -196,10 +197,10 @@ const Login = () => {
 
   // ---------- final: splash + sahi dashboard ----------
   const finishLogin = (accountType: string, displayName: string) => {
-    localStorage.removeItem(OTP_PENDING_KEY); // OTP verify (ya explicit skip) — ab dashboard allowed
+    safeLocal.removeItem(OTP_PENDING_KEY); // OTP verify (ya explicit skip) — ab dashboard allowed
     const t = String(accountType || 'artist').toLowerCase();
     try {
-      sessionStorage.setItem('rbs_welcome', JSON.stringify({
+      safeSession.setItem('rbs_welcome', JSON.stringify({
         type: t === 'label' ? 'label' : t === 'admin' || t === 'super_admin' ? 'admin' : 'artist',
         name: displayName || email.split('@')[0] || '',
         at: Date.now(),
@@ -232,14 +233,14 @@ const Login = () => {
         console.log('Pre-login signout:', signOutError);
       }
 
-      localStorage.removeItem('kliv_user_cache');
-      sessionStorage.clear();
+      safeLocal.removeItem('kliv_user_cache');
+      safeSession.clear();
 
       await auth.signIn(email, password);
 
       // Success - clear attempts
-      localStorage.removeItem(ATTEMPTS_KEY);
-      localStorage.removeItem(BLOCK_KEY);
+      safeLocal.removeItem(ATTEMPTS_KEY);
+      safeLocal.removeItem(BLOCK_KEY);
 
       const user = await auth.getUser();
       const userId = user?.userUuid;
@@ -272,7 +273,7 @@ const Login = () => {
 
           // ===== OTP SECURITY STEP — password sahi, ab code verify karo =====
           // Flag lagao: OTP verify hone tak dashboard band rahega
-          localStorage.setItem(OTP_PENDING_KEY, '1');
+          safeLocal.setItem(OTP_PENDING_KEY, '1');
           const accountType = String(profile.account_type || 'artist');
           const name = String(profile.display_name || email.split('@')[0] || '');
           setPending({ accountType, name });
@@ -283,17 +284,8 @@ const Login = () => {
         }
       }
 
-      if (userId) {
-        // registration ka OTP step adhura tha — wapas verification par bhejo
-        await auth.signOut();
-        toast({ title: 'Registration adhura hai', description: 'Wahi details aur password daal kar email OTP verify karein.' });
-        setLoading(false);
-        navigate('/register');
-        return;
-      }
-
       // profile nahi mila — tab bhi OTP ke bina dashboard nahi khulega
-      localStorage.setItem(OTP_PENDING_KEY, '1');
+      safeLocal.setItem(OTP_PENDING_KEY, '1');
       setPending({ accountType: 'artist', name: email.split('@')[0] });
       setStage('otp');
       setLoading(false);
@@ -315,8 +307,8 @@ const Login = () => {
           }
 
           customLoginSuccess = true;
-          localStorage.removeItem(ATTEMPTS_KEY);
-          localStorage.removeItem(BLOCK_KEY);
+          safeLocal.removeItem(ATTEMPTS_KEY);
+          safeLocal.removeItem(BLOCK_KEY);
 
           const userId = validUser.user_id;
           const profiles = await db.query('user_profiles', { user_id: `eq.${userId}` });

@@ -1,4 +1,5 @@
 // @ts-nocheck
+import { safeLocal, safeSession } from '@/lib/safeStorage';
 import React, { useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { Button } from '@/components/ui/button';
@@ -99,7 +100,7 @@ const Register = () => {
     });
 
     try {
-      localStorage.setItem('rb_chosen_plan', chosenPlan);
+      safeLocal.setItem('rb_chosen_plan', chosenPlan);
       if (chosenPlan === 'free') {
         await db.insert('subscriptions', { user_id: userId, user_name: name, user_email: email, plan: 'free', amount: 0, status: 'active', activated_at: new Date().toISOString(), expires_at: new Date(Date.now() + 3650 * 86400000).toISOString() });
       }
@@ -129,8 +130,8 @@ const Register = () => {
     setLoading(true);
     try {
       try { await auth.signOut(); } catch { /* ignore */ }
-      localStorage.removeItem('kliv_user_cache');
-      sessionStorage.clear();
+      safeLocal.removeItem('kliv_user_cache');
+      safeSession.clear();
 
       // account banao
       try {
